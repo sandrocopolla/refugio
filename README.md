@@ -15,7 +15,7 @@ Site: https://sandrocopolla.github.io/refugio/
 - **Meu diário**: três perguntas, cifrado com senha, só no aparelho.
 - **Alívio**: respirar, mudar de lugar, ler a Palavra, orar, chamar alguém.
 - **Eu caí. E agora?**: o caminho de volta. Nada é zerado nem registrado.
-- **Verdade**: 7 textos sobre vida, casamento, família e as pessoas na tela.
+- **Verdade**: 16 textos sobre mente, casamento, família, vida e as pessoas na tela.
 - **Meu espaço**: plano, aviso, barreiras, diário, caminhada e o que fica guardado.
 - **Mais**: orar, ajuda, pedir ajuda a alguém, privacidade, assinatura.
 
