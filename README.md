@@ -13,6 +13,7 @@ Site: https://sandrocopolla.github.io/refugio/
 - **Trilha do casal** (fora dos menus por enquanto): 30 dias a dois, em texto (`casais` em `index.html`).
 - **Aviso da hora difícil**: evento semanal na agenda do celular e aviso na tela Hoje.
 - **Meu diário**: três perguntas, cifrado com senha, só no aparelho.
+- **Meu Alívio**: recado na própria voz (ou escrito) e Alívio que começa pelo que mais ajuda.
 - **Alívio**: respirar, mudar de lugar, ler a Palavra, orar, chamar alguém.
 - **Eu caí. E agora?**: o caminho de volta. Nada é zerado nem registrado.
 - **Verdade**: 16 textos sobre mente, casamento, família, vida e as pessoas na tela.

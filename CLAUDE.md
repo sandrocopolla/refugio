@@ -19,6 +19,7 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 
 ## Privacidade
 - Nunca registrar nem enviar quedas ou o uso do Alívio.
+- Meu Alívio (desligado por padrão): guarda só a ordem do que ajuda (`S.l`), sem data nem contagem. O recado de voz (IndexedDB `nsc3`) só é gravado quando a pessoa toca em guardar, nunca toca sozinho e "Apagar tudo" o apaga.
 - Passos, respostas iniciais e Meu plano só ficam no aparelho, e só se a pessoa permitir. "Como você está hoje" nunca é guardado.
 - Diário (`nsc2`): só gravado cifrado com a senha da pessoa (PBKDF2 + AES-GCM); a senha nunca é guardada. Nunca gravar o texto aberto, nem rascunho.
 - As perguntas iniciais orientam: nunca dar nota nem diagnóstico.
