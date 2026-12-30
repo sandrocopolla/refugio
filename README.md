@@ -32,3 +32,14 @@ Site: https://sandrocopolla.github.io/refugio/
 
 ## Logo
 Em `logo/`: ícone (SVG e PNG de 180 a 1024) e logo com o nome, para fundo claro e escuro. Letra: Gabarito Bold, já convertida em desenho.
+
+## Assinatura (`conta.js`)
+
+As telas estão prontas: planos, entrar, pagamento, minha conta e termos. Para ver funcionando de mentira, abra o app com `?teste` no endereço. Sem isso, nada é cobrado e o app inteiro fica aberto.
+
+Falta, antes de vender:
+
+1. CNPJ e conta na empresa de pagamento (cartão e Pix Automático).
+2. Servidor: envio do link por e-mail, conta, aviso de pagamento e cancelamento.
+3. Conteúdo pago entregue pelo servidor só a quem assina, e repositório privado. Hoje os textos são públicos.
+4. Termos e política de privacidade lidos por um advogado; permissão da Biblica para a NVI.
