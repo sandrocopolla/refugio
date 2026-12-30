@@ -19,7 +19,9 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 
 ## Privacidade
 - Nunca registrar nem enviar quedas ou o uso do Alívio.
-- Os passos só ficam no aparelho, e só se a pessoa permitir.
+- Passos, respostas iniciais e Meu plano só ficam no aparelho, e só se a pessoa permitir. "Como você está hoje" nunca é guardado.
+- As perguntas iniciais orientam: nunca dar nota nem diagnóstico.
+- Lembretes na agenda com título neutro, sem link nem nome do app.
 - No celular aparece apenas "Refúgio".
 
 ## Ao mudar o app

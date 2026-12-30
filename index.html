@@ -53,6 +53,10 @@ nav .al{color:var(--ink);padding-top:0}nav .al i{width:62px;height:62px;border-r
 label.c{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
 input[type=checkbox]{width:24px;height:24px;accent-color:var(--water);margin:2px 0}
 .hero .mk{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:20px;color:#06343b}.mk{display:flex;align-items:center;gap:10px;font:700 21px/1 Gabarito,Figtree,sans-serif;margin:0}.hero .mk svg,.mk svg{width:38px;height:38px;flex:none}.m2{margin-bottom:22px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.chips .b{padding:12px 10px;min-height:52px;font-size:16px}
+.op button{justify-content:flex-start;text-align:left}.lnk{background:none;color:var(--water);text-decoration:underline;width:auto;padding:8px 0;min-height:44px}
+.f{display:block;margin:0 0 20px;font-weight:600}.f span{display:block;font-weight:400}.f input,.f select{display:block;width:100%;min-height:50px;margin-top:8px;padding:12px 14px;font:400 17px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--soft);border-radius:14px}
+.meu{background:#ffffff1f;border-radius:16px;padding:14px 16px;margin:0 0 14px}
 /* Alívio */
 .calm{position:fixed;inset:0;z-index:5;background:#0b4650;color:#fff;overflow:auto;color-scheme:dark}
 .calm>section{min-height:100%;max-width:520px;margin:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 24px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
@@ -210,7 +214,7 @@ a:'Vá ao culto neste domingo e fique um pouco depois do fim. Se não tem igreja
 o:'Pai, obrigado por me dares uma família. Cura o que me feriu nela e o que eu feri. Ensina-me a não caminhar sozinho e a cuidar também de alguém. Amém.'},
 {t:'Vigiar quando tudo vai bem',v:['Assim, aquele que julga estar firme, cuide-se para que não caia!','1 Coríntios 10.12'],
 r:['Os dias bons também pedem cuidado. É neles que a gente tira o filtro, para de falar com o amigo e pensa: “isso já passou”.','Vigiar não é viver com medo. É conhecer a própria fraqueza e continuar perto de quem é forte. Logo depois deste aviso, Paulo lembra que Deus é fiel e dá o escape. As duas coisas andam juntas.','A tentação pode voltar numa viagem, numa perda, numa semana cansativa, daqui a meses ou anos. Se voltar, não quer dizer que tudo foi em vão. Quer dizer que é hora de fazer o que você já aprendeu.'],
-a:'Escreva o seu plano numa folha: a minha hora difícil, a minha barreira, a minha pessoa, o meu versículo. Mostre-o a quem caminha com você.',
+a:'Preencha ou revise o <a href="#meu-plano">Meu plano</a>: a hora difícil, a barreira, a pessoa, o versículo. Mostre-o a quem caminha com você.',
 o:'Deus fiel, guarda-me também nos dias bons. Livra-me do orgulho que relaxa e do medo que paralisa. Mantém-me perto de ti até o fim. Amém.'},
 {t:'Continuar bebendo da fonte',v:['Mas quem beber da água que eu lhe der nunca mais terá sede. Ao contrário, a água que eu lhe der se tornará nele uma fonte de água a jorrar para a vida eterna.','João 4.14'],
 r:['No primeiro dia falamos de poços rachados. Hoje estamos junto a outro poço, onde Jesus conversou com uma mulher que tinha uma história difícil e vinha buscar água sozinha.','Ele sabia tudo sobre ela. E foi a ela que ofereceu água viva. Não esperou que ela arrumasse a vida primeiro.','Trinta dias não fazem de ninguém um vencedor definitivo. Talvez você esteja mais firme, talvez ainda esteja caindo e levantando. O que sustenta você não é o tamanho do seu progresso. É Cristo. Continue vindo a ele, amanhã e depois de amanhã. A fonte não seca.'],
@@ -289,20 +293,83 @@ P(['<b>192</b> para emergência de saúde, inclusive risco de tirar a própria v
 `<h2>Violência</h2>`+P(['<b>180</b>, Central de Atendimento à Mulher. <b>Disque 100</b>, para denunciar violência ou exploração sexual de crianças e adolescentes.'])+
 `<h2>Se você viu ou teme fazer mal a uma criança</h2>`+P(['Afaste-se da situação agora e fale com um profissional de saúde mental. Se há uma criança em risco, ligue 190. Buscar ajuda hoje protege essa criança e você.'])+
 `<h2>Acompanhamento</h2>`+P(['Procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você. Este app não substitui nenhum deles. Não pare remédio nem tratamento por conta própria.'])},
-privacidade:{v:'mais',t:'O que fica guardado',h:()=>P(['Nada sai do seu aparelho. Este app não pede nome, não pergunta com que frequência você cai e não registra quando você usa o Alívio.'])+
-`<label class="c"><input type="checkbox" id="guardar" ${S.g?'checked':''}><span><b>Guardar meus passos neste aparelho</b><br><span class="s">Só os dias concluídos e as barreiras marcadas. Desmarcar apaga tudo.</span></span></label><p class="s" style="margin-top:14px">Com a opção desligada, os passos somem quando você fecha o app. Uma queda nunca é registrada, em nenhum caso.</p><h2>Sem internet</h2><p>Depois da primeira visita, o app abre sem internet. Para isso, o aparelho guarda uma cópia das páginas do app, que é igual para todo mundo e não diz nada sobre você.</p>`},
+privacidade:{v:'mais',t:'O que fica guardado',h:()=>P(['Nenhuma resposta sua é enviada a nós. Este app não pede o seu nome, não pergunta quantas vezes você caiu e não registra quando você usa o Alívio nem como você disse que está hoje.'])+guardaBox()+`<p class="s" style="margin-top:14px">Com a opção desligada, tudo some quando você fecha o app. Uma queda nunca é registrada, em nenhum caso.</p><button class="b2" data-z>Apagar tudo agora</button><h2>O que sai do app</h2><p>Só o que você escolher: uma mensagem no WhatsApp, uma ligação ou um lembrete na sua agenda.</p><h2>Sem internet</h2><p>Depois da primeira visita, o app abre sem internet. Para isso, o aparelho guarda uma cópia das páginas do app, que é igual para todo mundo e não diz nada sobre você.</p>`},
 pesquisas:{v:'verdade',t:'Como lemos as pesquisas',h:()=>P(['Não somos médicos e não damos diagnóstico. Contamos o que estudos publicados encontraram e dizemos também o que eles não provam.','A maior parte mostra <b>associação</b>: duas coisas andam juntas. Isso é diferente de provar que uma causa a outra.','Nossa razão para deixar a pornografia não depende de estatística. Vem da Palavra de Deus. As pesquisas ajudam a ver, na vida das pessoas, um estrago que a Bíblia já descrevia.'])+`<h2>Fontes</h2><ul>${Object.values(F).map(x=>`<li>${x}</li>`).join('')}</ul>`},
 plano:{v:'mais',t:'Assinatura',h:()=>P(['Quem está em crise nunca encontra uma porta trancada.'])+`<h2>Sempre grátis</h2><ul><li>Botão Alívio</li><li>“Eu caí. E agora?”</li><li>Ajuda e contatos</li><li>Os 7 primeiros dias</li><li>Para quem descobriu</li></ul><h2>Com a assinatura</h2><ul><li>A trilha completa de 30 dias, em texto e áudio</li><li>Toda a biblioteca Verdade</li><li>Trilhas para casais, pais e solteiros</li><li>Conteúdo novo todo mês</li></ul><div class="box"><p>O preço ainda será definido. Quando houver cobrança, ela dirá claramente o valor, a renovação e como cancelar.</p></div>`}};
 
 /* ---------- estado ---------- */
-const K='nsc1';let S={d:[],b:[],g:0};
-try{const x=JSON.parse(localStorage.getItem(K));if(x&&Array.isArray(x.d)&&Array.isArray(x.b))S={d:x.d,b:x.b,g:1}}catch(e){}
-const salva=()=>{try{S.g?localStorage.setItem(K,JSON.stringify({d:S.d,b:S.b})):localStorage.removeItem(K)}catch(e){}};
+const K='nsc1';const vazio=()=>({d:[],b:[],g:0,q:{},p:{}});let S=vazio();
+try{const x=JSON.parse(localStorage.getItem(K));if(x&&Array.isArray(x.d)&&Array.isArray(x.b))S={d:x.d,b:x.b,g:1,q:x.q||{},p:x.p||{}}}catch(e){}
+const salva=()=>{try{S.g?localStorage.setItem(K,JSON.stringify({d:S.d,b:S.b,q:S.q,p:S.p})):localStorage.removeItem(K)}catch(e){}};
 const prox=()=>{for(let i=1;i<=30;i++)if(!S.d.includes(i))return i;return 0};
 const rio=()=>{const p=[...Array(30)].map((_,i)=>{const l=i/6|0,c=i%6;return[45+(l%2?5-c:c)*82,34+l*66]});
 const path=n=>p.slice(0,n).map((q,i)=>{if(!i)return'M'+q;const a=p[i-1];return a[1]===q[1]?'L'+q:`C${a[0]+(a[0]>250?52:-52)} ${a[1]} ${q[0]+(q[0]>250?52:-52)} ${q[1]} ${q}`}).join('');
 let n=0;while(S.d.includes(n+1))n++;
 return`<svg class="river" viewBox="-14 0 528 332" role="group" aria-label="Trilha de 30 dias"><path d="${path(30)}" fill="none" stroke="var(--foam)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>${n>1?`<path d="${path(n)}" fill="none" stroke="var(--water)" stroke-width="22" stroke-linecap="round"/>`:''}${p.map((q,i)=>{const k=i+1,f=S.d.includes(k),a=k<=dias.length;const s=`<circle cx="${q[0]}" cy="${q[1]}" r="23" fill="${f?'var(--deep)':a?'var(--card)':'var(--foam)'}" stroke="${a?'var(--water)':'var(--line)'}" stroke-width="${a?3:1}"/><text x="${q[0]}" y="${q[1]+7}" fill="${f?'#fff':a?'var(--ink)':'var(--soft)'}">${k}</text>`;return a?`<a href="#dia-${k}" aria-label="Dia ${k}${f?', concluído':''}">${s}</a>`:`<g>${s}</g>`}).join('')}</svg>`};
+
+
+/* ---------- perguntas iniciais: orientam, não dão nota ---------- */
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const guardaBox=()=>`<label class="c"><input type="checkbox" id="guardar" ${S.g?'checked':''}><span><b>Guardar neste aparelho</b><br><span class="s">Os dias concluídos, as barreiras, as suas respostas e o Meu plano. Quem abrir o app neste aparelho poderá ver. Desmarcar apaga a cópia guardada.</span></span></label>`;
+const PQ=[
+['quem','O que trouxe você aqui?',{parar:'Quero deixar a pornografia',proteger:'Quero me proteger antes que vire um problema',conjuge:'Alguém que eu amo consome',pais:'Quero orientar meus filhos'}],
+['estado','Como está a sua vida hoje?',{casado:'Casamento',namoro:'Namoro ou noivado',so:'Vida de solteiro',outro:'Prefiro não dizer'}],
+['hora','Qual é a hora mais difícil?',{noite:'À noite, na cama',casa:'Quando fico só em casa',dia:'Depois de um dia ruim',fora:'Em viagem ou no trabalho',nsei:'Não sei dizer'}],
+['antes','O que costuma vir antes?',{cansaco:'Cansaço',solidao:'Solidão',raiva:'Raiva ou frustração',tedio:'Tédio',vergonha:'Vergonha ou culpa',nsei:'Não sei dizer'}],
+['sabe','Alguém de confiança sabe?',{sim:'Sim, e conversa comigo',antes:'Já soube, mas paramos de falar',nao:'Ainda não contei a ninguém'}]];
+let qi=0;
+const curto=()=>S.q.quem==='conjuge'||S.q.quem==='pais';
+const pronto=()=>curto()||PQ.every(([k])=>S.q[k]);
+const HORA={noite:'À noite, na cama',casa:'Quando fico só em casa',dia:'Depois de um dia ruim',fora:'Em viagem ou no trabalho'};
+function indicados(){const q=S.q;
+if(q.quem==='conjuge')return[['conjuge','Para quem descobriu','A sua dor faz sentido, e a culpa não é sua'],['v-distancia',art.distancia.t,art.distancia.d],['ajuda','Ajuda','Onde buscar apoio, inclusive se houver violência']];
+if(q.quem==='pais')return[['pais','Conversar com os filhos','Frases prontas para cada idade'],['v-filhos',art.filhos.t,art.filhos.d],['barreiras','Proteger o caminho','Barreiras para o celular e a casa']];
+const n={cansaco:9,solidao:10,raiva:11,tedio:24,vergonha:3}[q.antes]||4,a=[];
+a.push(['dia-'+n,dias[n-1].t,q.antes==='nsei'?'Para começar a perceber o caminho até a queda':'Porque você disse que isto costuma vir antes']);
+a.push(q.sabe==='sim'?['juntos','Quatro perguntas para toda semana','Para usar com quem já caminha com você']:q.sabe==='antes'?['juntos','Retome a conversa','Uma mensagem pronta para quem já sabe']:['dia-5',dias[4].t,'O passo que mais muda o peso do fardo']);
+a.push(q.estado==='casado'&&q.sabe!=='sim'?['contar','Contar ao cônjuge','Sem pressa, com preparo e um pastor']:q.estado==='so'?['dia-20',dias[19].t,'A sua vida não está em espera']:q.estado==='namoro'?['dia-19',dias[18].t,'Aprender a amar antes de casar']:['barreiras','Proteger o caminho','Barreiras simples para o seu celular']);
+return a}
+function pergunta(){const [k,t,o]=PQ[qi];return`<div class="top"><a href="#hoje">Deixar para depois</a><p class="s" style="margin:4px 0 6px">Pergunta ${qi+1} de ${PQ.length}</p><h1>${t}</h1></div><div class="stack op">${Object.entries(o).map(([v,x])=>`<button class="b2" data-q="${v}">${x}</button>`).join('')}</div>${qi?'<button class="lnk" data-qv>Voltar à pergunta anterior</button>':'<p class="s">Não há resposta errada, e ninguém recebe as suas respostas. Elas só ajudam a mostrar por onde começar.</p>'}`}
+
+/* ---------- como você está hoje ---------- */
+const EST={
+firme:['Com firmeza','Que bom. Agradeça antes de seguir.',['Bendiga o Senhor a minha alma! Não esqueça nenhuma de suas bênçãos!','Salmo 103.2'],'Um dia firme é presente de Deus. Aproveite a mente clara para conferir uma barreira ou mandar uma palavra de ânimo a alguém.','Pai, obrigado por hoje. Eu não cheguei aqui sozinho. Guarda-me também quando for difícil. Amém.',29],
+cansaco:['Com cansaço','O cansaço pesa. Não o leve para a tela.',['Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei descanso.','Mateus 11.28'],'Hoje talvez o passo mais santo seja dormir. Deixe o celular longe da cama e descanse mais cedo, se puder.','Jesus, eu não tenho mais força hoje. Eu venho a ti como estou. Dá-me descanso. Amém.',9],
+solidao:['Com solidão','Dizer que está só já é um começo.',['Volta-te para mim e tem misericórdia de mim, pois estou só e aflito.','Salmo 25.16'],'Ligue para alguém agora, mesmo que seja para falar de coisas simples. Uma voz de verdade vale mais do que mil imagens.','Senhor, volta-te para mim. Fica comigo neste silêncio e mostra-me a quem procurar. Amém.',10],
+raiva:['Com raiva','A raiva costuma procurar uma saída rápida.',['Quando vocês ficarem irados, não pequem. Apazigúem a sua ira antes que o sol se ponha.','Efésios 4.26'],'Conte a Deus o que aconteceu, sem enfeitar. Depois caminhe um pouco antes de responder a alguém ou pegar o celular.','Deus, tu viste o que me fizeram e também o que eu fiz. Acalma-me e guarda a minha boca e as minhas mãos. Amém.',11],
+tedio:['Com tédio','O tempo vazio também pode ser dado a Deus.',['Tenham cuidado com a maneira como vocês vivem; que não seja como insensatos, mas como sábios, aproveitando ao máximo cada oportunidade, porque os dias são maus.','Efésios 5.15-16'],'Levante-se e faça uma coisa pequena com as mãos: arrumar, cozinhar, consertar, escrever. Não comece pelo celular.','Senhor, recebe esta hora vazia. Mostra-me algo bom para fazer com ela. Amém.',24],
+tristeza:['Com tristeza','Você pode chorar diante de Deus.',['Graças ao grande amor do Senhor é que não somos consumidos, pois as suas misericórdias são inesgotáveis. Renovam-se cada manhã.','Lamentações 3.22-23'],'Lamentar também é fé. Se a tristeza não passa ou está pesada demais, não a carregue sozinho: <a href="#ajuda">veja a página Ajuda</a>.','Pai, estou triste, e tu sabes por quê. Fica perto. Sustenta-me até a manhã. Amém.',10],
+vergonha:['Com vergonha','Não se esconda de quem já sabe e ama.',['Portanto, agora já não há condenação para os que estão em Cristo Jesus.','Romanos 8.1'],'Se há pecado, confesse-o a Deus agora. Se já confessou, creia no perdão. Em Cristo, a vergonha não tem a última palavra.','Jesus, eu tenho vontade de me esconder. Mas é a ti que eu preciso ir. Cobre-me com a tua graça. Amém.',3]};
+const chips=()=>`<h2>Como você está hoje?</h2><div class="chips">${Object.entries(EST).map(([k,e])=>`<a class="b b2" href="#estou-${k}">${e[0]}</a>`).join('')}<a class="b bc" href="#alivio">Em tentação</a></div><p class="s">A sua resposta não fica guardada.</p>`;
+const estou=e=>T('hoje',e[1],'Hoje')+V(...e[2])+`<p style="margin-top:18px">${e[3]}</p><div class="box"><h3>Ore comigo</h3><p style="margin-top:8px">${e[4]}</p></div><div class="stack"><a class="b" href="#dia-${e[5]}">Ler: ${dias[e[5]-1].t}</a><a class="b b2" href="#alivio">Preciso do Alívio</a></div>`;
+
+/* ---------- meu plano ---------- */
+const fone=()=>{let n=String(S.p.fone||'').replace(/\D/g,'').replace(/^0+/,'');if(n.length===10||n.length===11)n='55'+n;return n.length>=12&&n.length<=15?n:''};
+const zap=i=>`https://wa.me/${fone()}?text=${encodeURIComponent(msgs[i])}`;
+const meuV=()=>dias[+S.p.verso-1]?.v;
+const temPlano=()=>['hora','barreira','pessoa','verso'].some(k=>S.p[k]);
+const campo=(k,t,d,x='')=>`<label class="f" for="p-${k}">${t}<span class="s">${d}</span><input id="p-${k}" data-p="${k}" value="${esc(S.p[k])}" maxlength="120" autocomplete="off" ${x}></label>`;
+const planoTxt=()=>['Meu plano',S.p.hora&&'Minha hora difícil: '+S.p.hora,S.p.barreira&&'Minha barreira: '+S.p.barreira,S.p.pessoa&&'Minha pessoa: '+S.p.pessoa,meuV()&&`Meu versículo: “${meuV()[0]}” (${meuV()[1]})`].filter(Boolean).join('\n');
+
+/* ---------- lembrete na agenda do celular, com título neutro ---------- */
+const CALMA='Um momento de calma',p2=n=>String(n).padStart(2,'0');
+const quando=()=>{const [h,m]=($('lH').value||'20:30').split(':'),d=new Date();d.setHours(+h,+m,0,0);if(d<new Date())d.setDate(d.getDate()+1);return d};
+const loc=d=>d.getFullYear()+p2(d.getMonth()+1)+p2(d.getDate())+'T'+p2(d.getHours())+p2(d.getMinutes())+'00';
+const regra=()=>'FREQ=DAILY;COUNT='+$('lN').value;
+function google(){const d=quando();window.open('https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:CALMA,dates:loc(d)+'/'+loc(new Date(+d+6e5)),ctz:Intl.DateTimeFormat().resolvedOptions().timeZone,recur:'RRULE:'+regra()}),'_blank','noopener')}
+async function agenda(){const f=new File([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Momento de calma//PT','CALSCALE:GREGORIAN','BEGIN:VEVENT',`UID:${Date.now()}@momento`,'DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART:'+loc(quando()),'DURATION:PT10M','RRULE:'+regra(),'SUMMARY:'+CALMA,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+CALMA,'TRIGGER:PT0S','END:VALARM','END:VEVENT','END:VCALENDAR',''].join('\r\n')],'lembrete.ics',{type:'text/calendar'});
+if(/iP(hone|ad|od)/.test(navigator.userAgent)&&navigator.canShare?.({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}return}
+const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
+
+Object.assign(pag,{
+caminho:{v:'hoje',t:'Por onde começar',h:()=>P([S.q.quem==='conjuge'?'Sentimos muito por esta dor. Você não precisa resolver tudo hoje. Comece por aqui:':S.q.quem==='pais'?'Que bom que você quer conversar antes. Comece por aqui:':'Obrigado pela sinceridade. Isto não é uma nota nem um diagnóstico, é só um bom começo:'])+L(curto()?indicados():[['dia-1','1. '+dias[0].t,'O primeiro dia da trilha'],...indicados()])+
+(curto()?'':`<div class="stack"><a class="b" href="#meu-plano">Montar o meu plano</a><a class="b b2" href="#lembrete">Pôr um lembrete diário</a></div>`)+`<h2>As suas respostas</h2>`+guardaBox()+`<p class="s" style="margin-top:14px">Sem marcar, elas somem quando você fecha o app.</p><a href="#comecar">Responder de novo</a>`},
+'meu-plano':{v:'mais',t:'Meu plano',h:()=>P(['Decida agora, com a mente clara, o que fazer quando a tentação vier. O plano aparece dentro do Alívio.'])+
+campo('hora','Minha hora difícil','Quando a tentação costuma chegar','placeholder="Ex.: à noite, na cama"')+campo('barreira','Minha barreira','O que você muda antes dessa hora','placeholder="Ex.: o celular carrega na sala"')+campo('pessoa','Minha pessoa','O primeiro nome de quem você vai chamar','placeholder="Ex.: Marcos"')+campo('fone','Telefone dela','Opcional, com DDD. Põe o botão de ligar no Alívio','type="tel" inputmode="tel"')+
+`<label class="f" for="p-verso">Meu versículo<span class="s">Para dizer em voz baixa na hora difícil</span><select id="p-verso" data-p="verso"><option value="">Escolha um</option>${dias.map((d,i)=>`<option value="${i+1}" ${+S.p.verso===i+1?'selected':''}>${d.v[1]}: ${d.t}</option>`).join('')}</select></label><div id="pv">${meuV()?V(...meuV()):''}</div>`+
+guardaBox()+`<p class="s" style="margin-top:14px">Sem marcar, o plano some quando você fecha o app. Nada é enviado a ninguém.</p><div class="stack"><button data-cp>Copiar para mostrar à minha pessoa</button><a class="b b2" href="#lembrete">Pôr um lembrete diário</a></div>`},
+lembrete:{v:'mais',t:'Lembrete diário',h:()=>P(['O lembrete vai para a agenda do seu celular com o título <b>“Um momento de calma”</b>. Nada nele diz qual é o app nem o assunto.','Uma boa ideia é marcar um pouco antes da sua hora difícil.'])+
+`<label class="f" for="lH">Horário<input type="time" id="lH" value="${['casa','dia'].includes(S.q.hora)?'18:30':S.q.hora==='fora'?'12:30':'20:30'}"></label><label class="f" for="lN">Por quanto tempo<select id="lN"><option value="30">30 dias, como a trilha</option><option value="90">3 meses</option><option value="365">1 ano</option></select></label><div class="stack"><button data-lg>Pôr na Agenda Google</button><button class="b2" data-li>iPhone ou outra agenda</button></div><p class="s">Na agenda, confirme para salvar. Para parar, apague o evento por lá. Se a sua agenda é compartilhada, outras pessoas verão o título.</p>`}});
 
 /* ---------- telas ---------- */
 const msgs=['Oi! Estou lutando contra a pornografia e não quero mais fazer isso sozinho(a). Você pode orar por mim e me perguntar toda semana como estou?','Estou num momento difícil agora. Pode me ligar?'];
@@ -310,12 +377,14 @@ const manda=i=>`<div class="box"><p>${msgs[i]}</p><div class="stack"><a class="b
 const tela={
 hoje(){const p=prox(),d=p&&dias[p-1];return`<div class="hero main-hero"><p class="mk">${marca}Refúgio</p>${cena}<div><p>${p?'Dia '+p+' de 30':'Trilha concluída'}</p><h1>${p?d.t:'Continue perto do Refúgio'}</h1></div></div>
 <div class="stack">${p?`<a class="b" href="#dia-${p}">Ler o passo de hoje</a>`:`<a class="b" href="#continuar">Dar o próximo passo</a>`}<a class="b bc" href="#alivio">Estou em tentação agora</a></div><p style="text-align:center"><a href="#caiu">Eu caí. E agora?</a></p>
+${pronto()?'':`<div class="box"><h3>É a sua primeira vez aqui?</h3><p style="margin:8px 0 16px">Cinco perguntas rápidas mostram por onde começar.</p><a class="b" href="#comecar">Responder agora</a></div>`}${chips()}
 ${V('Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.','Salmo 46.1')}<h2>O caminho de 30 dias</h2>${rio()}<p class="s"><a href="#trilha">Ver os títulos dos 30 dias</a></p>
-<h2>Para ler hoje</h2>${L([['v-casamento',art.casamento.t,art.casamento.d],['conjuge','Descobri que ele ou ela consome','Para o marido ou a esposa que está sofrendo'],['barreiras','Proteger o caminho','Barreiras simples para o seu celular']])}`},
+<h2>${pronto()?'Para você':'Para ler hoje'}</h2>${L(pronto()?indicados():[['v-casamento',art.casamento.t,art.casamento.d],['conjuge','Descobri que ele ou ela consome','Para o marido ou a esposa que está sofrendo'],['barreiras','Proteger o caminho','Barreiras simples para o seu celular']])}`},
+comecar(){return pergunta()},
 trilha(){return T('hoje','Os 30 dias','Hoje')+L(dias.map((d,i)=>['dia-'+(i+1),`${i+1}. ${d.t}`,S.d.includes(i+1)?'Concluído':d.v[1]]))},
 verdade(){const g=[...new Set(Object.values(art).map(a=>a.g))];return`<div class="top"><h1>Verdade</h1><p style="margin:12px 0 0">O que a pornografia faz com a vida, o casamento e a família. Com pesquisas, com os limites delas e à luz da Bíblia.</p></div>`+g.map(x=>`<h2>${x}</h2>`+L(Object.entries(art).filter(e=>e[1].g===x).map(([k,a])=>['v-'+k,a.t,a.d]))).join('')+`<h2>Transparência</h2>`+L([['pesquisas','Como lemos as pesquisas','Fontes e limites']])},
 juntos(){return`<div class="top"><h1>Juntos</h1></div>`+V('Confessem os seus pecados uns aos outros e orem uns pelos outros para serem curados.','Tiago 5.16')+`<h2>Chame alguém para caminhar com você</h2>`+manda(0)+`<h2>Quatro perguntas para toda semana</h2><ol><li>Como foi a sua semana diante de Deus?</li><li>O que você viu ou procurou que não quer me contar?</li><li>O que veio antes: cansaço, solidão, raiva?</li><li>Como posso orar e ajudar nesta semana?</li></ol><h2>Para a sua casa</h2>`+L([['conjuge','Para quem descobriu','A dor do marido ou da esposa'],['contar','Contar ao cônjuge','Como falar a verdade com amor'],['pais','Conversar com os filhos','Frases prontas para cada idade']])},
-mais(){return`<div class="top"><p class="mk m2">${marca}Refúgio</p><h1>Mais</h1></div>`+L([['orar','Orar','Orações curtas para horas difíceis'],['continuar','O próximo passo','O convite de Jesus e como seguir em frente'],['barreiras','Proteger o caminho','Barreiras para o celular e a casa'],['caiu','Eu caí. E agora?','O caminho de volta'],['ajuda','Ajuda','Emergência, violência e acompanhamento'],['privacidade','O que fica guardado','A sua privacidade'],['plano','Assinatura','O que é grátis e o que é pago']])+`<p class="s" style="margin-top:28px">Conteúdo para maiores de 18 anos. Este app oferece apoio espiritual e informação; não faz diagnóstico nem substitui tratamento.</p><p class="s">Textos bíblicos: Nova Versão Internacional (NVI), © Biblica, Inc.</p>`}};
+mais(){return`<div class="top"><p class="mk m2">${marca}Refúgio</p><h1>Mais</h1></div>`+L([['meu-plano','Meu plano','O que fazer na hora difícil'],['lembrete','Lembrete diário','Na agenda do celular, com título neutro'],['orar','Orar','Orações curtas para horas difíceis'],['continuar','O próximo passo','O convite de Jesus e como seguir em frente'],['barreiras','Proteger o caminho','Barreiras para o celular e a casa'],['caiu','Eu caí. E agora?','O caminho de volta'],['ajuda','Ajuda','Emergência, violência e acompanhamento'],['comecar','Perguntas iniciais','Por onde começar'],['privacidade','O que fica guardado','A sua privacidade'],['plano','Assinatura','O que é grátis e o que é pago']])+`<p class="s" style="margin-top:28px">Conteúdo para maiores de 18 anos. Este app oferece apoio espiritual e informação; não faz diagnóstico nem substitui tratamento.</p><p class="s">Textos bíblicos: Nova Versão Internacional (NVI), © Biblica, Inc.</p>`}};
 const dia=n=>{const d=dias[n-1],f=S.d.includes(n);return T('hoje',d.t,'Hoje').replace('<h1>',`<p class="s" style="margin:4px 0 6px">Dia ${n} de 30</p><h1>`)+V(...d.v)+`<div style="height:14px"></div>`+P(d.r)+`<div class="box"><h3>Um passo para hoje</h3><p style="margin-top:8px">${d.a}</p></div><h2>Ore comigo</h2><p>${d.o}</p><div class="stack"><button data-d="${n}" ${f?'class="b2"':''}>${f?'Concluído. Desfazer':'Concluir o dia '+n}</button>${f&&n<dias.length?`<a class="b" href="#dia-${n+1}">Ir para o dia ${n+1}</a>`:''}${n===30?`<a class="b ${f?'':'b2'}" href="#continuar">Dar o próximo passo</a>`:''}</div>`};
 
 const ic={hoje:'<path d="M3 20c0-9 4-15 9-15s9 6 9 15zM9 20c0-5 1-8 3-8s3 3 3 8"/>',verdade:'<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',alivio:'<path d="M3 9c3-3 6-3 9 0s6 3 9 0M3 16c3-3 6-3 9 0s6 3 9 0"/>',juntos:'<circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M16 14c3 0 6 2 6 5"/>',mais:'<path d="M4 7h16M4 12h16M4 17h16"/>'};
@@ -329,12 +398,12 @@ const limpa=()=>{tm.forEach(clearTimeout);tm=[]};
 const agua=on=>{if(!on){ac&&ac.close();ac=null;return}try{ac=new (window.AudioContext||webkitAudioContext)();const n=ac.sampleRate*6,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<n;i++){l=(l+.03*(Math.random()*2-1))/1.03;d[i]=l*3}const m=ac.sampleRate/2|0;for(let i=0;i<m;i++){const k=i/m;d[n-m+i]=d[n-m+i]*(1-k)+d[i]*k}const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;s.loop=true;s.loopStart=.5;s.loopEnd=6;f.type='lowpass';f.frequency.value=900;g.gain.value=.35;s.connect(f).connect(g).connect(ac.destination);s.start()}catch(e){ac=null}};
 const al=[
 ['Pare aqui. Respire.',`<p>Deus está perto. Você não precisa vencer a noite inteira, só os próximos minutos.</p><div class="pool" id="pool"><i></i><i></i><i></i><span id="fala" aria-live="off">Inspire</span></div>`,'Seguir'],
-['Agora, mude de lugar',`<p>Escolha uma e faça já. O app espera.</p><div class="stack">${['Vou para onde tem gente','Vou lavar o rosto com água fria','Vou sair para andar um pouco','Vou deixar o celular em outro cômodo'].map(x=>`<button data-n>${x}</button>`).join('')}</div>`,'Já mudei'],
-['Você pode se aproximar',V('Assim sendo, aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.','Hebreus 4.16').replace('class="s"','style="opacity:.8"')+`<p>Este é o momento da necessidade. Jesus foi tentado e não pecou. Ele não se espanta com você.</p>`,'Seguir'],
+['Agora, mude de lugar',()=>`${S.p.barreira?`<p class="meu"><b>Do seu plano:</b> ${esc(S.p.barreira)}</p>`:''}<p>Escolha uma e faça já. O app espera.</p><div class="stack">${['Vou para onde tem gente','Vou lavar o rosto com água fria','Vou sair para andar um pouco','Vou deixar o celular em outro cômodo'].map(x=>`<button data-n>${x}</button>`).join('')}</div>`,'Já mudei'],
+['Você pode se aproximar',()=>V(...(meuV()||['Assim sendo, aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.','Hebreus 4.16'])).replace('class="s"','style="opacity:.8"')+`<p>Este é o momento da necessidade. Jesus foi tentado e não pecou. Ele não se espanta com você.</p>`,'Seguir'],
 ['Ore comigo',`<p style="font-size:20px">Jesus, eu estou sendo tentado agora.</p><p style="font-size:20px">O que essa tela promete, ela não pode me dar.</p><p style="font-size:20px">Tu és a fonte. Dá-me a tua graça nesta hora, mostra-me a saída e dá-me força para ir por ela.</p><p style="font-size:20px">Amém.</p>`,'Amém'],
-['Não fique só com isto',`<p>Uma mensagem basta: “${msgs[1]}”</p><div class="stack"><a class="b bc" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msgs[1])}">Abrir no WhatsApp</a><button data-c="1">Copiar mensagem</button></div>`,'Seguir'],
+['Não fique só com isto',()=>{const n=esc(S.p.pessoa),f=fone();return`<p>${n?`Chame ${n} agora. `:''}Uma mensagem basta: “${msgs[1]}”</p><div class="stack">${f?`<a class="b bc" href="tel:+${f}">Ligar${n?' para '+n:' agora'}</a>`:''}<a class="b ${f?'':'bc'}" target="_blank" rel="noopener" href="${zap(1)}">Abrir no WhatsApp</a><button data-c="1">Copiar mensagem</button></div>`},'Seguir'],
 ['Como você está agora?',`<div class="stack"><button data-f="hoje">Estou mais firme</button><button data-r>Ainda está forte</button><button data-f="caiu">Eu caí</button></div>`,'']];
-function calma(foco){limpa();const [t,h,b]=al[passo];$('calm').innerHTML=`<div class="calm" role="dialog" aria-modal="true" aria-label="Alívio"><section><header><button data-f="hoje">Sair</button><button data-s aria-pressed="${!!ac}">Som de água: ${ac?'ligado':'desligado'}</button></header><div class="steps" role="img" aria-label="Passo ${passo+1} de ${al.length}">${al.map((_,i)=>`<i class="${i<=passo?'on':''}"></i>`).join('')}</div><div class="mid"><h1 tabindex="-1" id="ct">${t}</h1>${h}</div>${b?`<button class="bc" data-n>${b}</button>`:''}</section></div>`;
+function calma(foco){limpa();const [t,h,b]=al[passo];$('calm').innerHTML=`<div class="calm" role="dialog" aria-modal="true" aria-label="Alívio"><section><header><button data-f="hoje">Sair</button><button data-s aria-pressed="${!!ac}">Som de água: ${ac?'ligado':'desligado'}</button></header><div class="steps" role="img" aria-label="Passo ${passo+1} de ${al.length}">${al.map((_,i)=>`<i class="${i<=passo?'on':''}"></i>`).join('')}</div><div class="mid"><h1 tabindex="-1" id="ct">${t}</h1>${typeof h==='function'?h():h}</div>${b?`<button class="bc" data-n>${b}</button>`:''}</section></div>`;
 if(foco)$('ct').focus({preventScroll:true});
 if(!passo){const ciclo=()=>{const p=$('pool');if(!p)return;p.className='pool in';$('fala').textContent='Inspire';tm=[setTimeout(()=>{p.className='pool out';$('fala').textContent='Solte'},4000),setTimeout(ciclo,10000)]};tm=[setTimeout(ciclo,60)]}}
 
@@ -343,9 +412,12 @@ function rota(){let h=location.hash.slice(1)||'hoje',m;
 const fora=h==='alivio';$('m').inert=fora;document.querySelector('nav').inert=fora;
 if(fora){passo=0;if(!ant){$('m').innerHTML=tela.hoje();menu()}ant=h;calma(1);return}
 limpa();agua(0);$('calm').innerHTML='';let html;
+if(h==='comecar'&&ant!==h)qi=0;
+if(h==='caminho'&&!pronto())h='comecar';
 if(tela[h]){html=tela[h]();aba=nomes[h]?h:'hoje'}
 else if((m=/^dia-(\d+)$/.exec(h))&&dias[m[1]-1]){html=dia(+m[1]);aba='hoje'}
 else if((m=/^v-(\w+)$/.exec(h))&&art[m[1]]){const a=art[m[1]];html=T('verdade',a.t,'Verdade')+a.h();aba='verdade'}
+else if((m=/^estou-(\w+)$/.exec(h))&&EST[m[1]]){html=estou(EST[m[1]]);aba='hoje'}
 else if(pag[h]){const p=pag[h];html=T(p.v,p.t,nomes[p.v])+p.h();aba=p.v}
 else{h='hoje';html=tela.hoje();aba='hoje'}
 $('m').innerHTML=html;menu();if(ant){scrollTo(0,0);$('m').focus({preventScroll:true})}ant=h}
@@ -353,16 +425,23 @@ $('m').innerHTML=html;menu();if(ant){scrollTo(0,0);$('m').focus({preventScroll:t
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
 if('d'in d){const n=+d.d;S.d=S.d.includes(n)?S.d.filter(x=>x!==n):[...S.d,n];salva();const y=scrollY;$('m').innerHTML=dia(n);scrollTo(0,y);document.querySelector(`[data-d="${n}"]`).focus({preventScroll:true})}
 else if('c'in d){let ok=1;try{await navigator.clipboard.writeText(msgs[d.c])}catch(x){ok=0}b.textContent=ok?'Mensagem copiada':'Selecione o texto acima para copiar'}
+else if('q'in d){const k=PQ[qi][0];S.q={...S.q,[k]:d.q};if(k==='quem'&&curto())S.q={quem:d.q};if(k==='hora'&&HORA[d.q]&&!S.p.hora)S.p.hora=HORA[d.q];salva();if(curto()||qi===PQ.length-1)location.hash='caminho';else{qi++;$('m').innerHTML=pergunta();scrollTo(0,0);$('m').focus({preventScroll:true})}}
+else if('qv'in d){qi--;$('m').innerHTML=pergunta();$('m').focus({preventScroll:true})}
+else if('cp'in d){if(!temPlano()){b.textContent='Preencha ao menos um campo';return}let ok=1;try{await navigator.clipboard.writeText(planoTxt())}catch(x){ok=0}b.textContent=ok?'Plano copiado':'Não foi possível copiar'}
+else if('lg'in d)google();
+else if('li'in d)agenda();
+else if('z'in d){if(b.dataset.z!=='1'){b.dataset.z='1';b.textContent='Toque de novo para apagar tudo'}else{S=vazio();salva();$('guardar').checked=false;b.dataset.z='';b.textContent='Tudo foi apagado'}}
 else if('n'in d){passo++;calma(1)}
 else if('r'in d){passo=1;calma(1)}
 else if('f'in d)location.hash=d.f;
 else if('s'in d){agua(!ac);b.setAttribute('aria-pressed',!!ac);b.textContent='Som de água: '+(ac?'ligado':'desligado')}});
 document.addEventListener('change',e=>{const t=e.target;if(t.id==='guardar')S.g=t.checked?1:0;else if(t.dataset.b){const i=+t.dataset.b;S.b=t.checked?[...S.b,i]:S.b.filter(x=>x!==i)}else return;salva()});
+document.addEventListener('input',e=>{const k=e.target.dataset.p;if(!k)return;S.p={...S.p,[k]:e.target.value};salva();if(k==='verso')$('pv').innerHTML=meuV()?V(...meuV()):''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash==='#alivio')location.hash='hoje'});
 addEventListener('hashchange',rota);
 $('side').innerHTML=cena.replace(/id="(ceu|ag)"/g,'id="$1b"').replace(/url\(#(ceu|ag)\)/g,'url(#$1b)')+'<p>Refúgio</p>';
 const hot=window.claude&&window.claude.hot;
-const boot=d=>{if(d&&d.S)S=d.S;rota()};
+const boot=d=>{if(d&&d.S)S={...vazio(),...d.S};rota()};
 if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
 if(hot&&hot.ready)hot.ready(boot);else boot(hot&&hot.data);
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
