@@ -1,6 +1,6 @@
 // Refúgio: abre sem internet depois da primeira visita.
 // Ao mudar algo no app, aumente o número abaixo.
-const V = 'refugio-v26';
+const V = 'refugio-v27';
 const ARQ = ['index.html', 'trilhas.js', 'conta.js', 'manifest.webmanifest', 'fonts/figtree.woff2', 'fonts/gabarito.woff2',
   'logo/refugio-icone-180.png', 'logo/refugio-icone-192.png', 'img/noite.jpg'];
 const raiz = self.registration.scope;

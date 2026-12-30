@@ -5,6 +5,9 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 ## Conteúdo
 - Base: a Escritura, na linha reformada. Bíblia na NVI, edição atual (a de bible.com, versão 129), conferida lá antes de citar. Não misturar com a edição antiga.
 - A solução está em Cristo. Não prometer cura, prazo, fim da tentação nem restauração do casamento.
+- Referências (ajudam a explicar a Escritura, nunca ficam acima dela): João Calvino, Tim Keller, Augustus Nicodemus, Hernandes Dias Lopes, Henri Nouwen, John Piper, Charles Spurgeon, C. S. Lewis, Martinho Lutero, Agostinho, Karl Barth, D. A. Carson, Wayne Grudem (*Teologia Sistemática*), Jonathan Edwards, Herman Bavinck, R. C. Sproul, Martyn Lloyd-Jones, John Owen, Richard Baxter, Abraham Kuyper, João Crisóstomo.
+- Onde divergem, vale a linha reformada. Nouwen, Lewis, Baxter e Crisóstomo: pelo cuidado pastoral. Barth: com critério.
+- Pontos a guardar: pecado é contra Deus, não só um mau hábito; o desejo de cobiça já é pecado; a luta é pelo Espírito, em quem está unido a Cristo, nunca para ser aceito; promessas da aliança só a quem está em Cristo; quem perdoa é Deus; Palavra, Ceia e oração na igreja.
 - Graça e arrependimento juntos: nunca humilhar, nunca tratar o pecado como pequeno.
 - Não atribuir frase a um autor sem conferir a fonte.
 - Nada de diagnóstico nem orientação médica. Quando preciso, dizer: "procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você".
