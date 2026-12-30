@@ -1,8 +1,8 @@
 // Refúgio: abre sem internet depois da primeira visita.
 // Ao mudar algo no app, aumente o número abaixo.
-const V = 'refugio-v15';
+const V = 'refugio-v16';
 const ARQ = ['index.html', 'manifest.webmanifest', 'fonts/figtree.woff2', 'fonts/gabarito.woff2',
-  'logo/refugio-icone-180.png', 'logo/refugio-icone-192.png'];
+  'logo/refugio-icone-180.png', 'logo/refugio-icone-192.png', 'img/noite.jpg'];
 const raiz = self.registration.scope;
 const guarda = () => caches.open(V).then(c => c.addAll(ARQ.map(x => new Request(raiz + x, { cache: 'no-cache' }))));
 
