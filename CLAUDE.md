@@ -26,3 +26,8 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 
 ## Ao mudar o app
 - Aumentar `V` em `sw.js`, que precisa continuar começando com `refugio-`.
+
+## Foco
+- O Refúgio existe para ajudar quem luta contra a pornografia a se libertar. Não criar trilha para o cônjuge ferido: para ele há só a página "Para quem descobriu".
+- Trilha do casal: os dois já sabem e querem; um pastor por perto; nunca em caso de violência; nunca pressionar o cônjuge ferido a perdoar, confiar ou ter intimidade.
+- Pesquisas: preferir as mais recentes e sempre dizer o que o estudo não prova.
