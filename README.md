@@ -12,7 +12,7 @@ Site: https://sandrocopolla.github.io/refugio/
 - **Trilha do solteiro**: 30 dias, em texto (`solo` em `index.html`).
 - **Trilha do casal** (fora dos menus por enquanto): 30 dias a dois, em texto (`casais` em `index.html`).
 - **Aviso da hora difícil**: evento semanal na agenda do celular e aviso na tela Hoje.
-- **Meu diário**: três perguntas, cifrado com senha, só no aparelho.
+- **Meu diário**: três perguntas, marcas e resumo da semana, cifrado com senha, só no aparelho.
 - **Separado para hoje**: leitura, preparo e oração escolhidos pelas respostas e pela hora difícil (`leitura()`); não guarda nada.
 - **Meu Alívio**: recado na própria voz (ou escrito) e Alívio que começa pelo que mais ajuda.
 - **Alívio**: respirar, mudar de lugar, ler a Palavra, orar, chamar alguém.
