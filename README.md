@@ -22,7 +22,7 @@ Site: https://sandrocopolla.github.io/refugio/
 ## O que falta
 - Gravar os áudios.
 - Pedir à Biblica a permissão para uso comercial da NVI.
-- Fazer a revisão pastoral de todos os textos. As fontes da NVI variam em Mateus 11.28 e 1 Coríntios 6.20 conforme a edição: escolher uma edição e padronizar.
+- Fazer a revisão pastoral de todos os textos.
 - Ler os estudos completos: os números foram conferidos só por resumos de busca.
 - Consultar o nome no INPI e nas lojas.
 - Definir preço e cobrança; preparar para as lojas.

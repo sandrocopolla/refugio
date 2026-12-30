@@ -3,7 +3,7 @@
 App pago, sem nenhuma conexão com outros projetos do autor.
 
 ## Conteúdo
-- Base: a Escritura, na linha reformada. Bíblia na NVI, conferida antes de citar.
+- Base: a Escritura, na linha reformada. Bíblia na NVI, edição atual (a de bible.com, versão 129), conferida lá antes de citar. Não misturar com a edição antiga.
 - A solução está em Cristo. Não prometer cura, prazo, fim da tentação nem restauração do casamento.
 - Graça e arrependimento juntos: nunca humilhar, nunca tratar o pecado como pequeno.
 - Não atribuir frase a um autor sem conferir a fonte.
