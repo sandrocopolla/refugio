@@ -1,0 +1,23 @@
+# Regras do projeto Refúgio
+
+App pago, sem nenhuma conexão com outros projetos do autor.
+
+## Conteúdo
+- Base: a Escritura, na linha reformada. Bíblia na NVI, conferida antes de citar.
+- A solução está em Cristo. Não prometer cura, prazo, fim da tentação nem restauração do casamento.
+- Graça e arrependimento juntos: nunca humilhar, nunca tratar o pecado como pequeno.
+- Não atribuir frase a um autor sem conferir a fonte.
+- Nada de diagnóstico nem orientação médica. Quando preciso, dizer: "procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você".
+- Pesquisas: sempre com a fonte e com o que o estudo não prova. Associação não é causa.
+- Nada gráfico ou sensual, em texto ou imagem.
+- O cônjuge ferido nunca é culpado. Violência: proteger-se primeiro.
+
+## Produto (propostas ainda por confirmar com o autor)
+- Só para maiores de 18 anos.
+- Sempre grátis: Alívio, "Eu caí", Ajuda, "Para quem descobriu" e os 7 primeiros dias.
+- Sem contagem regressiva nem pressão para assinar.
+
+## Privacidade
+- Nunca registrar nem enviar quedas ou o uso do Alívio.
+- Os passos só ficam no aparelho, e só se a pessoa permitir.
+- No celular aparece apenas "Refúgio".

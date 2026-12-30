@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Refúgio</title>
+<meta name="claude:search" content="Refúgio é o protótipo de um app cristão, em português, para quem quer deixar a pornografia. A pessoa segue uma trilha de 30 dias, abre o botão Alívio na hora da tentação, lê o que as pesquisas mostram sobre casamento e família, e encontra orações e orientação para cônjuges e pais. Visual de um abrigo iluminado na rocha, entre montanhas, em verde-água profundo e coral; parecido com um devocional guiado.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f1f8f5,#06252a);--card:light-dark(#fff,#0c343a);--ink:light-dark(#0b3036,#e6f4f0);--soft:light-dark(#456469,#a3c4c3);--line:light-dark(#cfe2dd,#1d4b51);--deep:#0b4650;--water:light-dark(#0f8c8c,#5fd0c5);--foam:light-dark(#d5eee8,#124249);--coral:#ff7352;--onc:#2b0c04}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
+h1{font-size:34px}h2{font-size:23px;margin:32px 0 12px}h3{font-size:19px;line-height:1.25}
+p{margin:0 0 14px}a{color:var(--water)}small,.s{font-size:14px;color:var(--soft);line-height:1.5}
+button,.b{font:600 17px/1.2 Figtree,sans-serif;min-height:50px;padding:14px 20px;border:0;border-radius:16px;background:var(--deep);color:#fff;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;text-align:center}
+.b2{background:var(--foam);color:var(--ink)}.bc{background:var(--coral);color:var(--onc)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+main{max-width:620px;margin:0 auto;padding:0 20px calc(120px + env(safe-area-inset-bottom,0px))}
+main:focus{outline:0}
+.hero{margin:0 -20px;position:relative;color:#fff;background:#0b4650;overflow:hidden}
+.hero svg{display:block;width:100%;height:clamp(220px,34vh,320px)}
+.hero div{padding:2px 20px 24px}
+.hero p{margin:0 0 6px;font-weight:600}
+.top{padding:calc(20px + env(safe-area-inset-top,0px)) 0 18px}
+.top a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+.stack{display:grid;gap:10px;margin:18px 0}
+.v{font:500 23px/1.35 Gabarito,Figtree,sans-serif;margin:22px 0 6px}
+.box{background:var(--foam);border-radius:20px;padding:20px;margin:22px 0}.box p:last-child,.box ul:last-child{margin-bottom:0}
+.list{list-style:none;padding:0;margin:0}
+.list a{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:16px 0;color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.list a:after{content:"";width:9px;height:9px;border:solid var(--water);border-width:2px 2px 0 0;rotate:45deg;grid-area:1/2/3/3;align-self:center}
+.list span{grid-column:1;color:var(--soft);font-size:15px;line-height:1.45}
+.big{font:700 60px/1 Gabarito,sans-serif;color:var(--water);margin:0 0 6px}
+.bar{margin:14px 0}.bar b{display:flex;justify-content:space-between;font-weight:600;font-size:15px;gap:12px}.bar i{display:block;height:16px;border-radius:8px;background:var(--water);margin-top:5px}.bar.o i{background:var(--coral)}
+.river{width:100%;display:block;margin:4px 0}.river text{font:600 19px Figtree,sans-serif;text-anchor:middle}
+nav{position:fixed;z-index:3;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);padding:0 8px env(safe-area-inset-bottom,0px)}
+nav div{display:grid;grid-template-columns:repeat(5,1fr);max-width:620px;margin:auto;align-items:end}
+nav a{display:grid;justify-items:center;gap:3px;padding:10px 0;color:var(--soft);text-decoration:none;font-size:13px;font-weight:600}
+nav a[aria-current]{color:var(--water)}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav .al{color:var(--ink);padding-top:0}nav .al i{width:62px;height:62px;border-radius:50%;background:var(--coral);color:var(--onc);display:grid;place-items:center;margin-top:-22px;border:5px solid var(--card)}nav .al svg{width:28px;height:28px}
+label.c{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;accent-color:var(--water);margin:2px 0}
+/* Alívio */
+.calm{position:fixed;inset:0;z-index:5;background:#0b4650;color:#fff;overflow:auto;color-scheme:dark}
+.calm>section{min-height:100%;max-width:520px;margin:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 24px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
+.calm header{display:flex;justify-content:space-between;gap:8px}.calm header>*{width:auto;min-height:44px;padding:8px 14px;background:#ffffff1f;color:#fff;font-size:15px}
+.calm .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 0}
+.calm h1{margin-bottom:16px}.calm .stack button,.calm .stack .b{background:#ffffff1f}.calm .stack .bc{background:var(--coral);color:var(--onc)}
+.steps{display:flex;gap:6px;margin-top:16px}.steps i{flex:1;height:4px;border-radius:2px;background:#ffffff33}.steps .on{background:#8fe3d6}
+.pool{width:min(68vw,270px);aspect-ratio:1;margin:18px auto;position:relative;display:grid;place-items:center;font:600 28px Gabarito,sans-serif}
+.pool i{position:absolute;inset:0;border-radius:50%;background:#5fd0c5;opacity:.2;transform:scale(.5);transition:transform 4s ease-in-out}.pool i+i{inset:14%;opacity:.35}.pool i+i+i{inset:28%;opacity:.55}
+.pool span{position:relative}.pool.in i{transform:scale(1)}.pool.out i{transition-duration:6s}
+.side{display:none}
+@media(min-width:1000px){.side{display:block;position:fixed;inset:0 50% 0 0;background:#0b4650}.side svg{width:100%;height:100%}.side p{position:absolute;left:48px;bottom:40px;color:#fff;font:600 44px/1.05 Gabarito,sans-serif;max-width:9em;margin:0}main{margin:0 0 0 50%;max-width:none;padding-inline:max(20px,calc((50vw - 580px)/2))}nav{left:50%}.main-hero svg{display:none}.hero.main-hero{background:none;color:var(--ink);margin:0;overflow:visible}.main-hero div{padding:44px 0 0}}
+@media(prefers-reduced-motion:reduce){.pool i{transition:none!important}}
+</style></head><body>
+<div class="side" id="side"></div>
+<main id="m" tabindex="-1"></main>
+<nav aria-label="Principal"><div id="n"></div></nav>
+<div id="calm"></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const cena=`<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+<linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#79cdbf"/><stop offset="1" stop-color="#e9f2d8"/></linearGradient>
+<linearGradient id="ag" x2="0" y2="1"><stop stop-color="#ffb27a"/><stop offset="1" stop-color="#fff0c4"/></linearGradient></defs>
+<path fill="url(#ceu)" d="M0 0h600v400H0z"/><circle cx="455" cy="92" r="34" fill="#fff6dc"/>
+<path fill="#9fd3c4" d="M0 170C80 110 130 90 190 130S300 190 370 130 520 90 600 150V400H0z"/>
+<path fill="#5fa9a0" d="M0 220C70 160 140 150 210 190S330 240 420 180 560 170 600 200V400H0z"/>
+<path fill="#2d7f7d" d="M0 235C90 200 170 205 240 235L262 400H0z"/><path fill="#246f70" d="M600 215C520 190 440 215 375 240L330 400H600z"/>
+<path fill="#175c62" d="M172 300C176 236 206 172 262 146c30-14 64-12 92 8 46 32 70 88 76 146z"/><path fill="#2f8684" d="M172 300C176 236 206 172 262 146c30-14 64-12 92 8l-34 22-42 6-30 44-22 74z"/>
+<path fill="#0b4048" d="M250 300c-2-52 12-92 50-94 40-2 56 42 54 94z"/><path fill="url(#ag)" d="M264 300c-2-42 8-78 37-80 31-2 42 38 40 80z"/>
+<path fill="#ffe9b8" d="M264 298h77c14 26 40 48 74 74H176c44-22 76-46 88-74z"/><path fill="#ffd694" d="M264 298h22c-8 28-32 52-62 74h-48c44-22 76-46 88-74z"/>
+<path fill="#0b4650" d="M0 300c60-18 130 0 190 30 40 20 90 38 150 40 90 2 180-60 260-62v92H0z"/>
+<path fill="none" stroke="#0b4650" stroke-width="5" stroke-linecap="round" d="M60 306c-4-30-12-46-24-62M66 304c2-28 8-44 22-58M548 316c-2-28-12-44-22-56M552 314c4-26 10-38 24-50"/></svg>`;
+const V=(t,r)=>`<p class="v">“${t}”</p><p class="s">${r}, NVI</p>`;
+const L=(a)=>`<ul class="list">${a.map(([h,t,d])=>`<li><a href="#${h}"><h3>${t}</h3><span>${d||''}</span></a></li>`).join('')}</ul>`;
+const T=(h,t,volta)=>`<div class="top"><a href="#${h}">Voltar${volta?' para '+volta:''}</a><h1>${t}</h1></div>`;
+const P=a=>a.map(x=>`<p>${x}</p>`).join('');
+const X=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const bar=(t,n,m,o)=>`<div class="bar ${o?'o':''}"><b><span>${t}</span><span>${n}%</span></b><i style="width:${n/m*100}%"></i></div>`;
+
+/* ---------- trilha ---------- */
+const dias=[
+{t:'A sede por trás',v:['O meu povo cometeu dois crimes: eles me abandonaram, a mim, a fonte de água viva; e cavaram as suas próprias cisternas, cisternas rachadas que não retêm água.','Jeremias 2.13'],
+r:['Talvez você tenha chegado aqui com vergonha. Entre assim mesmo.','Deus usa uma imagem simples: gente com sede, ao lado de uma fonte, bebendo de um poço rachado. A pornografia promete consolo, descanso, companhia. Entrega por alguns minutos e deixa a sede maior.','Deus não zomba da sua sede. Ele aponta onde está a água. Antes de lutar contra a tela, vale perguntar o que você tem ido buscar nela.'],
+a:'Pense na última vez. O que veio antes: cansaço, solidão, raiva, tédio? Dê um nome a isso, só entre você e Deus.',
+o:'Senhor, eu tenho cavado poços que não seguram água. Mostra-me a minha sede de verdade e leva-me à fonte, que és tu. Em nome de Jesus, amém.'},
+{t:'Trazer para a luz',v:['Quem esconde os seus pecados não prospera, mas quem os confessa e abandona encontra misericórdia.','Provérbios 28.13'],
+r:['Este pecado cresce no escuro. Aba anônima, histórico apagado, porta trancada. O segredo cansa e convence você de que ninguém o amaria se soubesse.','Deus já sabe, e o texto não termina em exposição. Termina em misericórdia. Confessar é parar de defender o que está nos ferindo.','Repare nos dois verbos: confessa e abandona. Os dois começam com um passo pequeno.'],
+a:'Conte a Deus, em voz alta e sem rodeios, o que você tem escondido. Não precisa de palavras bonitas.',
+o:'Pai, tu já conheces o que eu escondo. Eu paro de fingir diante de ti. Tem misericórdia de mim por causa de Jesus. Amém.'},
+{t:'O que a cruz já resolveu',v:['Portanto, agora já não há condenação para os que estão em Cristo Jesus.','Romanos 8.1'],
+r:['Existe uma culpa que leva você a Deus e uma vergonha que faz fugir dele. A primeira diz: “isto é pecado, volte”. A segunda diz: “você é isto, desista”.','Para quem está em Cristo, a condenação já caiu sobre Jesus. Você não luta para ser aceito. Luta porque já foi aceito.','Se você ainda não confia nele, este convite também é seu: venha a Cristo como está, com fé e arrependimento. Ele recebe pecadores.'],
+a:'Quando a acusação vier hoje, responda com este versículo. Leia-o três vezes, devagar.',
+o:'Jesus, tu levaste a minha condenação. Ensina-me a odiar o pecado sem fugir de ti. Que a tua graça seja o chão onde eu piso hoje. Amém.'},
+{t:'A porta de saída',v:['Deus é fiel; ele não permitirá que vocês sejam tentados além do que podem suportar.','1 Coríntios 10.13'],
+r:['O versículo continua: Deus providencia também um escape. A saída muitas vezes é bem concreta: uma porta, um telefone desligado, um amigo que atende.','A tentação costuma ter hora e lugar. Quem conhece o próprio caminho até a queda pode sair dele mais cedo, enquanto ainda está longe.','Fugir não é covardia. José deixou a capa para trás e correu (Gênesis 39.12).'],
+a:'Descubra a sua hora mais difícil e mude uma coisa nela. Se for à noite, deixe o celular carregando fora do quarto hoje.',
+o:'Deus fiel, abre os meus olhos para a saída antes que eu passe por ela. E dá-me pernas para correr. Amém.'},
+{t:'Uma pessoa que saiba',v:['Levem os fardos pesados uns dos outros e, assim, cumpram a lei de Cristo.','Gálatas 6.2'],
+r:['Quase todo mundo tenta vencer isto sem contar a ninguém. O segredo, porém, é parte do que prende.','Cristo não nos deu apenas perdão. Deu irmãos. Alguém que saiba, pergunte e ore muda o peso do fardo.','Escolha bem: uma pessoa madura na fé, discreta, do mesmo sexo que você, que não se espante nem passe a mão na cabeça. Um pastor é um bom começo.'],
+a:'Escolha essa pessoa. Se tiver coragem, mande hoje a mensagem que está em Juntos. Se não, ore pelo nome dela.',
+o:'Senhor, eu tenho medo de ser conhecido. Mostra-me a quem contar e dá-me coragem de falar a verdade. Amém.'},
+{t:'De escravo a filho',v:['Portanto, se o Filho os libertar, vocês de fato serão livres.','João 8.36'],
+r:['Pouco antes, Jesus tinha dito que quem vive pecando é escravo do pecado. Você talvez conheça bem esta sensação: prometer que foi a última vez e voltar.','Ele não diz isso para humilhar. Diz porque veio libertar. A liberdade começa nele, não na nossa promessa.','Isso não significa que a tentação some, nem que haja prazo. Significa que o pecado já não é o dono da casa. Em Cristo você pode dizer não, cair e levantar, e continuar sendo filho.'],
+a:'Troque a frase “eu nunca mais vou” por uma oração: “Jesus, hoje eu preciso de ti”. Repita antes da sua hora difícil.',
+o:'Senhor Jesus, eu já prometi muito. Hoje eu peço. Liberta-me e ensina-me a viver como filho. Amém.'},
+{t:'Um trono de graça',v:['Assim sendo, aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.','Hebreus 4.16'],
+r:['Sete dias. Talvez sem quedas, talvez com alguma. O convite é o mesmo: aproxime-se.','O versículo anterior diz que Jesus foi tentado como nós, porém sem pecado. Ele conhece a força da tentação e não se afasta de quem está nela.','O momento da necessidade é justamente aquele em que você mais quer se esconder. É ali que o trono está aberto.'],
+a:'Olhe para a semana. Agradeça por uma saída que Deus lhe deu e escolha uma barreira nova em Proteger o caminho.',
+o:'Jesus, tu foste tentado e venceste. Recebe-me como estou, ajuda-me no momento da necessidade e guarda a semana que começa. Amém.'}];
+const futuros=['Guardar os olhos','O descanso que falta','Quando a solidão chama','A raiva que procura alívio','Pessoas, não imagens','O corpo pertence ao Senhor','Duas semanas: o que Deus mostrou','Depois de uma queda','Arrependimento, não remorso','A mentira do “só desta vez”','O sexo como presente de Deus','Amar uma pessoa inteira','Para quem é solteiro','Três semanas: gratidão','Contar ao cônjuge com um pastor','Reparar o que foi quebrado','O tempo que volta','Servir em vez de consumir','A mente renovada','Alegria maior','A igreja como família','Vigiar quando tudo vai bem','Continuar bebendo da fonte'];
+
+/* ---------- pesquisas ---------- */
+const F={
+perry:X('https://pubmed.ncbi.nlm.nih.gov/28497988/','Perry e Schleifer, Journal of Sex Research, 2018')+' e '+X('https://www.eurekalert.org/news-releases/829948','nota da Associação Americana de Sociologia, 2016'),
+wright:X('https://culturereframed.org/library-article/2017-pornography-consumption-and-satisfaction-a-meta%E2%80%90analysis/','Wright, Tokunaga, Kraus e Klann, Human Communication Research, 2017'),
+will:X('https://pubmed.ncbi.nlm.nih.gov/26228990/','Willoughby, Carroll, Busby e Brown, Archives of Sexual Behavior, 2016'),
+butler:X('https://scholarsarchive.byu.edu/facpub/4457','Zitzman e Butler, Sexual Addiction &amp; Compulsivity, 2009'),
+ifs:X('https://ifstudies.org/blog/the-truth-hurts-less-pornography-use-disclosure-vs-deception','Institute for Family Studies'),
+fritz:X('https://link.springer.com/article/10.1007/s10508-020-01773-0','Fritz, Malic, Paul e Zhou, Archives of Sexual Behavior, 2020'),
+common:X('https://www.commonsensemedia.org/press-releases/new-report-reveals-truths-about-how-teens-engage-with-pornography','Common Sense Media, 2023'),
+grubbs:X('https://www.apa.org/news/press/releases/2020/02/religious-moral-porn-addiction','Associação Americana de Psicologia, 2020')+' e '+X('https://pubmed.ncbi.nlm.nih.gov/30076491/','Grubbs e colegas, 2019')};
+const lim=(t,f)=>`<div class="box"><h3>O que o estudo não prova</h3><p style="margin-top:8px">${t}</p><p class="s">Fonte: ${f}.</p></div>`;
+const art={
+casamento:{g:'Casamento',t:'O risco de divórcio quase dobrou',d:'O que mudou para quem começou a consumir depois de casado',h:()=>
+P(['Pesquisadores americanos acompanharam pessoas casadas, ouvidas três vezes entre 2006 e 2014. Compararam quem começou a ver pornografia no período com quem não começou. Depois olharam quantos tinham se divorciado na entrevista seguinte.'])+
+bar('Não começou a consumir',6,16)+bar('Começou a consumir',11,16,1)+bar('Mulheres que começaram',16,16,1)+
+lim('Que a pornografia, sozinha, causou o divórcio. Um casamento já em crise também pode levar alguém à tela, e os próprios autores tratam a direção com cuidado. Entre quem ia ao culto toda semana, o aumento foi praticamente nulo.',F.perry)+
+P(['Números não decidem o futuro do seu casamento. Mas mostram que isto não é um hábito particular sem consequência. A Bíblia chama marido e mulher de “uma só carne” (Gênesis 2.24): o que um faz em segredo chega ao outro.'])},
+satisfacao:{g:'Casamento',t:'Mais consumo, menos satisfação',d:'50 estudos, mais de 50 mil pessoas, 10 países',h:()=>
+`<p class="big">50 estudos</p>`+P(['Uma análise juntou 50 pesquisas, com mais de 50 mil participantes de 10 países. Entre os homens, quanto maior o consumo de pornografia, menor a satisfação sexual e no relacionamento. Entre as mulheres, a relação não apareceu.','A tela treina o olhar para a novidade, a comparação e o controle. O amor real pede o contrário: presença, paciência, entrega.'])+
+lim('Que uma coisa causa a outra. A ligação média é pequena e pode correr nos dois sentidos: a insatisfação também pode levar ao consumo.',F.wright)},
+distancia:{g:'Casamento',t:'O que ninguém conta em casa',d:'O segredo e a distância entre o casal',h:()=>
+`<p class="big">1.755 casais</p>`+P(['Neste estudo, quanto maior a diferença de consumo entre os dois, pior o relacionamento: menos satisfação, menos estabilidade, menos conversa boa e mais agressividade.','Em outra pesquisa com casais, 37% dos homens relataram mais consumo do que a parceira imaginava.','E, em entrevistas com 14 esposas em terapia de casal, os pesquisadores ouviram a mesma sequência: uma rachadura na confiança, a distância crescendo e, por fim, a sensação de não estar segura ao lado do marido.'])+
+lim('Que todo casal viverá isto. Os dois primeiros mostram associação, não causa. O terceiro ouviu poucas mulheres, todas já em terapia: ajuda a entender a dor, não a medir quantas a sentem.',[F.will,F.ifs,F.butler].join('; '))},
+filhos:{g:'Família',t:'Aos 12 anos, em média',d:'Quando os adolescentes veem pela primeira vez',h:()=>
+`<p class="big">73%</p>`+P(['Numa pesquisa americana com 1.358 adolescentes de 13 a 17 anos, 73% já tinham visto pornografia na internet. A idade média da primeira vez foi 12 anos. Para muitos, a primeira vez foi sem querer.','Se foi assim com você, talvez tudo tenha começado antes de você entender o que via. Isso não tira a sua responsabilidade de hoje, mas merece compaixão, e merece ser contado a alguém de confiança.','Se você tem filhos, a conversa precisa chegar antes da tela.'])+
+lim('Como está o Brasil: a amostra é dos Estados Unidos.',F.common)+`<a class="b" href="#pais">Como conversar com os filhos</a>`},
+tela:{g:'Pessoas na tela',t:'O que a tela normaliza',d:'4.009 cenas de dois grandes sites',h:()=>
+P(['Pesquisadores analisaram 4.009 cenas de dois dos maiores sites gratuitos e contaram quantas tinham agressão física.'])+bar('Cenas com agressão no primeiro site',45,50,1)+bar('Cenas com agressão no segundo site',35,50,1)+
+P(['Em 97% dessas cenas, quem sofria a agressão era uma mulher. Na maioria, ela aparecia reagindo com indiferença ou prazer, como se não houvesse dor.','Cada pessoa ali foi criada à imagem de Deus (Gênesis 1.27). Tem nome, história e alguém que a ama. A pornografia pede que você esqueça isso. O evangelho pede que você se lembre.'])+
+lim('Que quem assiste se tornará violento. O estudo descreve o que está nas cenas, não o efeito em quem vê.',F.fritz)},
+vicio:{g:'Vida',t:'É mesmo um vício?',d:'O que se discute, e por que a sua luta é real',h:()=>
+P(['Os pesquisadores ainda debatem se “vício” é o termo certo. Alguns estudos mostram que pessoas religiosas se sentem viciadas com mais facilidade, porque o que fazem fere aquilo em que creem. Os mesmos autores dizem que isso não torna o problema imaginário.','Neste app usamos a palavra como as pessoas a usam no dia a dia, sem dar diagnóstico.','A Bíblia tem uma palavra mais antiga e mais séria. Jesus disse que quem vive pecando é escravo do pecado (João 8.34). E disse também quem liberta (João 8.36).'])+
+`<div class="box"><h3>Quando buscar mais ajuda</h3><p style="margin-top:8px">Se você tenta parar e não consegue, ou se isto afeta seu trabalho, seu sono ou sua casa, procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você. Se já faz tratamento, continue.</p><p class="s">Fontes: ${F.grubbs}.</p></div>`},
+alma:{g:'Vida',t:'O que acontece com a alma',d:'Por que o assunto é, antes de tudo, adoração',h:()=>
+V('Cria em mim um coração puro, ó Deus, e renova dentro de mim um espírito estável.','Salmo 51.10')+
+P(['Davi viu, desejou, tomou e escondeu (2 Samuel 11). Quando enfim orou, não pediu só para evitar o escândalo. Pediu um coração novo.','A pornografia não é apenas excesso de um desejo bom. É um culto pequeno e secreto, que oferece prazer sem amor, corpo sem pessoa, intimidade sem aliança. Aos poucos a oração fica difícil, o culto fica distante e a alegria simples perde o gosto.','Por isso, só instalar um bloqueador não basta. Barreiras ajudam muito, e nós as recomendamos. Mas o coração não fica vazio: ou bebe da fonte, ou volta ao poço rachado.','John Owen, pastor puritano, escreveu que ou matamos o pecado, ou ele nos mata (<i>A Mortificação do Pecado</i>, cap. 2). Ele também ensinava que essa luta é feita pelo Espírito, por quem já está unido a Cristo, nunca para comprar o amor de Deus.'])}};
+
+/* ---------- outras páginas ---------- */
+const pag={
+caiu:{v:'hoje',t:'Eu caí. E agora?',h:()=>V('Se confessarmos os nossos pecados, ele é fiel e justo para perdoar os nossos pecados e nos purificar de toda injustiça.','1 João 1.9')+
+P(['Não fuja de Deus agora. É a hora de correr para ele.'])+
+`<h2>Pare aqui</h2>`+P(['Uma queda não precisa virar uma noite inteira. Feche tudo, levante-se, saia do lugar.'])+
+`<h2>Fale a verdade a Deus</h2>`+P(['Sem desculpa e sem se xingar. “Pai, eu pequei contra ti. Perdoa-me por causa de Jesus. Não quero viver longe de ti. Amém.”'])+
+`<h2>Conte a alguém hoje</h2>`+P(['Não espere a vergonha passar. Uma frase basta: “Caí hoje. Ora por mim?”'])+
+`<h2>Olhe para o caminho, sem se castigar</h2>`+P(['O que veio antes? Que porta ficou aberta? Feche essa porta.'])+
+`<div class="box"><p>Os dias que você já caminhou continuam aqui. Este app não zera nada: a sua aceitação está em Cristo, não numa contagem. E a graça que perdoa também nos ensina a dizer não (Tito 2.11-12).</p></div><div class="stack"><a class="b" href="#hoje">Continuar a caminhada</a><a class="b b2" href="#juntos">Mandar uma mensagem a alguém</a></div>`},
+conjuge:{v:'juntos',t:'Para quem descobriu',h:()=>P(['Se você descobriu que seu marido ou sua esposa consome pornografia, a sua dor faz sentido. Muita gente a descreve como traição.','<b>A culpa não é sua.</b> Não foi o seu corpo, a sua idade nem o que você deixou de fazer.','Você não precisa fingir que está bem, nem decidir o futuro hoje. Lamentar diante de Deus é fé.'])+V('Como um pai tem compaixão de seus filhos, assim o Senhor tem compaixão dos que o temem.','Salmo 103.13')+
+`<h2>O que pode ajudar agora</h2><ul><li>Conte a uma pessoa madura e discreta, que ore com você.</li><li>Evite ir atrás de cada detalhe: algumas imagens ficam na memória.</li><li>Não vire fiscal do celular. Quem deve prestar contas precisa fazê-lo também a outra pessoa.</li><li>Procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você.</li></ul><h2>Perdão e confiança</h2>`+P(['Perdoar não é dizer que não foi nada, e não obriga você a confiar de novo no mesmo dia. A confiança se reconstrói com verdade e tempo. Não podemos prometer como o casamento ficará. Sabemos que Deus não abandona quem corre para ele.'])+
+`<div class="box"><p>Se há ameaça, agressão ou se você é forçada ou forçado a algo, isto é violência. Proteja-se primeiro. <a href="#ajuda">Veja a página Ajuda</a>.</p></div>`},
+contar:{v:'juntos',t:'Contar ao cônjuge',h:()=>P(['A verdade precisa chegar, e o modo de contar também é amor.'])+`<ul><li>Converse antes com um pastor. Peça que ele acompanhe vocês.</li><li>Conte tudo de uma vez, sem detalhes gráficos. Verdade em pedaços fere de novo a cada pedaço.</li><li>Não se justifique nem culpe o outro.</li><li>Dê espaço para choro, raiva e silêncio. Não peça perdão com pressa de encerrar o assunto.</li><li>Diga o que já mudou: quem sabe, que barreiras existem.</li></ul>`+V('Quem esconde os seus pecados não prospera, mas quem os confessa e abandona encontra misericórdia.','Provérbios 28.13')+P(['Não podemos prometer como a outra pessoa vai reagir. Conte porque é verdade e porque ela merece amor honesto.'])},
+pais:{v:'juntos',t:'Conversar com os filhos',h:()=>P(['Não espere a conversa perfeita. Várias conversas curtas valem mais do que um discurso.'])+
+`<h2>Crianças pequenas</h2>`+P(['“Seu corpo foi feito por Deus e é bom. Se aparecer foto ou vídeo de gente sem roupa, feche e venha me contar. Você não vai levar bronca.”'])+
+`<h2>Pré-adolescentes</h2>`+P(['“Existe uma coisa na internet chamada pornografia. Ela mostra pessoas como se fossem coisas. Muita gente vê sem querer. Se acontecer, quero ser a primeira pessoa a saber.”'])+
+`<h2>Adolescentes</h2>`+P(['“Como é isso entre os seus amigos?” Ouça mais do que fala. Conte, com sabedoria, que você também precisa de graça.'])+
+`<h2>Se você descobriu que já aconteceu</h2>`+P(['Respire antes de reagir. A primeira frase dele ou dela pode depender da sua primeira cara. Diga: “obrigado por me contar, eu amo você, vamos cuidar disso juntos”.'])+
+`<h2>Em casa</h2><ul><li>Telas fora do quarto à noite, para todos, pais também.</li><li>Filtro no aparelho e no Wi-Fi.</li><li>Conversa sempre aberta. Filtro nenhum a substitui.</li></ul><div class="box"><p>Se um adulto mostrou esse conteúdo ao seu filho ou pediu fotos dele, isto é crime. Ligue 190 se houver perigo agora, ou <b>Disque 100</b> para denunciar.</p></div>`},
+barreiras:{v:'mais',t:'Proteger o caminho',h:()=>P(['Barreira não muda o coração. Mas dá tempo para você se lembrar de quem é.'])+
+['Celular carrega fora do quarto à noite','Filtro de sites adultos ligado no aparelho','Outra pessoa criou a senha do filtro','Apaguei os aplicativos e contas que me puxam para lá','Nada de tela no banheiro ou na cama','Tenho um plano para viagens e noites a sós','Uma pessoa pode me perguntar a qualquer hora'].map((x,i)=>`<label class="c"><input type="checkbox" id="bar${i}" data-b="${i}" ${S.b.includes(i)?'checked':''}><span>${x}</span></label>`).join('')+
+`<h2>Onde fica o filtro</h2>`+P(['<b>iPhone:</b> Ajustes, Tempo de Uso, Conteúdo e Privacidade, e limite os sites adultos no conteúdo web.','<b>Android:</b> ligue o SafeSearch na busca do Google e use o controle dos pais. O caminho muda conforme a marca.'])+`<p class="s">Os nomes dos menus podem variar com a versão do sistema.</p>`},
+orar:{v:'mais',t:'Orar',h:()=>[['Antes de dormir','Pai, o dia acabou e eu estou cansado de lutar. Guarda os meus pensamentos enquanto durmo. Se eu acordar, que eu me lembre de ti primeiro. Amém.'],['Quando estou só em casa','Senhor, a casa está vazia, mas tu estás aqui. Não quero viver uma vida diante das pessoas e outra diante de ti. Enche este silêncio. Amém.'],['Por quem eu feri','Deus, o meu pecado machucou quem eu amo. Consola essa pessoa como eu não consigo. Dá-me paciência para ouvir a dor que causei, sem me defender. Amém.'],['Por quem está nas telas','Senhor, tu conheces pelo nome cada pessoa que eu usei como imagem. Perdoa-me. Protege quem está sendo explorado e faz justiça. Amém.'],['Quando não consigo orar','Jesus, eu não tenho palavras. Tem misericórdia de mim. Amém.']].map(([t,o])=>`<h2>${t}</h2><p>${o}</p>`).join('')},
+ajuda:{v:'mais',t:'Ajuda',h:()=>`<div class="stack"><a class="b bc" href="tel:192">SAMU: ligue 192</a><a class="b bc" href="tel:190">Polícia: ligue 190</a><a class="b b2" href="tel:188">CVV, apoio emocional: ligue 188</a></div>`+
+P(['<b>192</b> para emergência de saúde, inclusive risco de tirar a própria vida. <b>190</b> para perigo agora. <b>188</b> para conversar, a qualquer hora.'])+
+`<h2>Violência</h2>`+P(['<b>180</b>, Central de Atendimento à Mulher. <b>Disque 100</b>, para denunciar violência ou exploração sexual de crianças e adolescentes.'])+
+`<h2>Se você viu ou teme fazer mal a uma criança</h2>`+P(['Afaste-se da situação agora e fale com um profissional de saúde mental. Se há uma criança em risco, ligue 190. Buscar ajuda hoje protege essa criança e você.'])+
+`<h2>Acompanhamento</h2>`+P(['Procure ajuda profissional, de um psicólogo, terapeuta ou psiquiatra, e também um pastor para orientar você. Este app não substitui nenhum deles. Não pare remédio nem tratamento por conta própria.'])},
+privacidade:{v:'mais',t:'O que fica guardado',h:()=>P(['Nada sai do seu aparelho. Este app não pede nome, não pergunta com que frequência você cai e não registra quando você usa o Alívio.'])+
+`<label class="c"><input type="checkbox" id="guardar" ${S.g?'checked':''}><span><b>Guardar meus passos neste aparelho</b><br><span class="s">Só os dias concluídos e as barreiras marcadas. Desmarcar apaga tudo.</span></span></label><p class="s" style="margin-top:14px">Com a opção desligada, os passos somem quando você fecha o app. Uma queda nunca é registrada, em nenhum caso.</p>`},
+pesquisas:{v:'verdade',t:'Como lemos as pesquisas',h:()=>P(['Não somos médicos e não damos diagnóstico. Contamos o que estudos publicados encontraram e dizemos também o que eles não provam.','A maior parte mostra <b>associação</b>: duas coisas andam juntas. Isso é diferente de provar que uma causa a outra.','Nossa razão para deixar a pornografia não depende de estatística. Vem da Palavra de Deus. As pesquisas ajudam a ver, na vida das pessoas, um estrago que a Bíblia já descrevia.'])+`<h2>Fontes</h2><ul>${Object.values(F).map(x=>`<li>${x}</li>`).join('')}</ul>`},
+plano:{v:'mais',t:'Assinatura',h:()=>P(['Quem está em crise nunca encontra uma porta trancada.'])+`<h2>Sempre grátis</h2><ul><li>Botão Alívio</li><li>“Eu caí. E agora?”</li><li>Ajuda e contatos</li><li>Os 7 primeiros dias</li><li>Para quem descobriu</li></ul><h2>Com a assinatura</h2><ul><li>A trilha completa de 30 dias, em texto e áudio</li><li>Toda a biblioteca Verdade</li><li>Trilhas para casais, pais e solteiros</li><li>Conteúdo novo todo mês</li></ul><div class="box"><p>O preço ainda será definido. Quando houver cobrança, ela dirá claramente o valor, a renovação e como cancelar.</p></div>`}};
+
+/* ---------- estado ---------- */
+const K='nsc1';let S={d:[],b:[],g:0};
+try{const x=JSON.parse(localStorage.getItem(K));if(x&&Array.isArray(x.d)&&Array.isArray(x.b))S={d:x.d,b:x.b,g:1}}catch(e){}
+const salva=()=>{try{S.g?localStorage.setItem(K,JSON.stringify({d:S.d,b:S.b})):localStorage.removeItem(K)}catch(e){}};
+const prox=()=>{for(let i=1;i<=7;i++)if(!S.d.includes(i))return i;return 0};
+const rio=()=>{const p=[...Array(30)].map((_,i)=>{const l=i/6|0,c=i%6;return[45+(l%2?5-c:c)*82,34+l*66]});
+const path=n=>p.slice(0,n).map((q,i)=>{if(!i)return'M'+q;const a=p[i-1];return a[1]===q[1]?'L'+q:`C${a[0]+(a[0]>250?52:-52)} ${a[1]} ${q[0]+(q[0]>250?52:-52)} ${q[1]} ${q}`}).join('');
+let n=0;while(S.d.includes(n+1))n++;
+return`<svg class="river" viewBox="-14 0 528 332" role="group" aria-label="Trilha de 30 dias"><path d="${path(30)}" fill="none" stroke="var(--foam)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>${n>1?`<path d="${path(n)}" fill="none" stroke="var(--water)" stroke-width="22" stroke-linecap="round"/>`:''}${p.map((q,i)=>{const k=i+1,f=S.d.includes(k),a=k<=7;const s=`<circle cx="${q[0]}" cy="${q[1]}" r="23" fill="${f?'var(--deep)':a?'var(--card)':'var(--foam)'}" stroke="${a?'var(--water)':'var(--line)'}" stroke-width="${a?3:1}"/><text x="${q[0]}" y="${q[1]+7}" fill="${f?'#fff':a?'var(--ink)':'var(--soft)'}">${k}</text>`;return a?`<a href="#dia-${k}" aria-label="Dia ${k}${f?', concluído':''}">${s}</a>`:`<g>${s}</g>`}).join('')}</svg>`};
+
+/* ---------- telas ---------- */
+const msgs=['Oi! Estou lutando contra a pornografia e não quero mais fazer isso sozinho(a). Você pode orar por mim e me perguntar toda semana como estou?','Estou num momento difícil agora. Pode me ligar?'];
+const manda=i=>`<div class="box"><p>${msgs[i]}</p><div class="stack"><a class="b" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msgs[i])}">Abrir no WhatsApp</a><button class="b2" style="background:var(--card)" data-c="${i}">Copiar mensagem</button></div></div>`;
+const tela={
+hoje(){const p=prox(),d=p&&dias[p-1];return`<div class="hero main-hero">${cena}<div><p>${p?'Dia '+p+' de 30':'Primeira semana concluída'}</p><h1>${p?d.t:'Continue perto do Refúgio'}</h1></div></div>
+<div class="stack">${p?`<a class="b" href="#dia-${p}">Ler o passo de hoje</a>`:`<a class="b" href="#dia-1">Reler a primeira semana</a>`}<a class="b bc" href="#alivio">Estou em tentação agora</a></div><p style="text-align:center"><a href="#caiu">Eu caí. E agora?</a></p>
+${V('Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.','Salmo 46.1')}<h2>O caminho de 30 dias</h2>${rio()}<p class="s">Nesta primeira versão, os 7 primeiros dias estão prontos. <a href="#trilha">Ver os títulos de todos</a></p>
+<h2>Para ler hoje</h2>${L([['v-casamento',art.casamento.t,art.casamento.d],['conjuge','Descobri que ele ou ela consome','Para o marido ou a esposa que está sofrendo'],['barreiras','Proteger o caminho','Barreiras simples para o seu celular']])}`},
+trilha(){return T('hoje','Os 30 dias','Hoje')+L(dias.map((d,i)=>['dia-'+(i+1),`${i+1}. ${d.t}`,S.d.includes(i+1)?'Concluído':d.v[1]]))+`<h2>Em preparação</h2><ol start="8">${futuros.map(x=>`<li>${x}</li>`).join('')}</ol>`},
+verdade(){const g=[...new Set(Object.values(art).map(a=>a.g))];return`<div class="top"><h1>Verdade</h1><p style="margin:12px 0 0">O que a pornografia faz com a vida, o casamento e a família. Com pesquisas, com os limites delas e à luz da Bíblia.</p></div>`+g.map(x=>`<h2>${x}</h2>`+L(Object.entries(art).filter(e=>e[1].g===x).map(([k,a])=>['v-'+k,a.t,a.d]))).join('')+`<h2>Transparência</h2>`+L([['pesquisas','Como lemos as pesquisas','Fontes e limites']])},
+juntos(){return`<div class="top"><h1>Juntos</h1></div>`+V('Confessem os seus pecados uns aos outros e orem uns pelos outros para serem curados.','Tiago 5.16')+`<h2>Chame alguém para caminhar com você</h2>`+manda(0)+`<h2>Quatro perguntas para toda semana</h2><ol><li>Como foi a sua semana diante de Deus?</li><li>O que você viu ou procurou que não quer me contar?</li><li>O que veio antes: cansaço, solidão, raiva?</li><li>Como posso orar e ajudar nesta semana?</li></ol><h2>Para a sua casa</h2>`+L([['conjuge','Para quem descobriu','A dor do marido ou da esposa'],['contar','Contar ao cônjuge','Como falar a verdade com amor'],['pais','Conversar com os filhos','Frases prontas para cada idade']])},
+mais(){return`<div class="top"><h1>Mais</h1></div>`+L([['orar','Orar','Orações curtas para horas difíceis'],['barreiras','Proteger o caminho','Barreiras para o celular e a casa'],['caiu','Eu caí. E agora?','O caminho de volta'],['ajuda','Ajuda','Emergência, violência e acompanhamento'],['privacidade','O que fica guardado','A sua privacidade'],['plano','Assinatura','O que é grátis e o que é pago']])+`<p class="s" style="margin-top:28px">Conteúdo para maiores de 18 anos. Este app oferece apoio espiritual e informação; não faz diagnóstico nem substitui tratamento.</p><p class="s">Textos bíblicos: Nova Versão Internacional (NVI), © Biblica, Inc.</p>`}};
+const dia=n=>{const d=dias[n-1],f=S.d.includes(n);return T('hoje',d.t,'Hoje').replace('<h1>',`<p class="s" style="margin:4px 0 6px">Dia ${n} de 30</p><h1>`)+V(...d.v)+`<div style="height:14px"></div>`+P(d.r)+`<div class="box"><h3>Um passo para hoje</h3><p style="margin-top:8px">${d.a}</p></div><h2>Ore comigo</h2><p>${d.o}</p><div class="stack"><button data-d="${n}" ${f?'class="b2"':''}>${f?'Concluído. Desfazer':'Concluir o dia '+n}</button>${f&&n<7?`<a class="b" href="#dia-${n+1}">Ir para o dia ${n+1}</a>`:''}</div>`};
+
+const ic={hoje:'<path d="M3 20c0-9 4-15 9-15s9 6 9 15zM9 20c0-5 1-8 3-8s3 3 3 8"/>',verdade:'<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',alivio:'<path d="M3 9c3-3 6-3 9 0s6 3 9 0M3 16c3-3 6-3 9 0s6 3 9 0"/>',juntos:'<circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M16 14c3 0 6 2 6 5"/>',mais:'<path d="M4 7h16M4 12h16M4 17h16"/>'};
+const nomes={hoje:'Hoje',verdade:'Verdade',alivio:'Alívio',juntos:'Juntos',mais:'Mais'};
+let aba='hoje';
+function menu(){$('n').innerHTML=Object.keys(ic).map(k=>`<a href="#${k}" ${k==='alivio'?'class="al"':''} ${k===aba?'aria-current="page"':''}>${k==='alivio'?'<i>':''}<svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg>${k==='alivio'?'</i>':''}${nomes[k]}</a>`).join('')}
+
+/* ---------- Alívio: abre já respirando ---------- */
+let passo=0,tm=[],ac=null;
+const limpa=()=>{tm.forEach(clearTimeout);tm=[]};
+const agua=on=>{if(!on){ac&&ac.close();ac=null;return}try{ac=new (window.AudioContext||webkitAudioContext)();const n=ac.sampleRate*6,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<n;i++){l=(l+.03*(Math.random()*2-1))/1.03;d[i]=l*3}const m=ac.sampleRate/2|0;for(let i=0;i<m;i++){const k=i/m;d[n-m+i]=d[n-m+i]*(1-k)+d[i]*k}const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;s.loop=true;s.loopStart=.5;s.loopEnd=6;f.type='lowpass';f.frequency.value=900;g.gain.value=.35;s.connect(f).connect(g).connect(ac.destination);s.start()}catch(e){ac=null}};
+const al=[
+['Pare aqui. Respire.',`<p>Deus está perto. Você não precisa vencer a noite inteira, só os próximos minutos.</p><div class="pool" id="pool"><i></i><i></i><i></i><span id="fala" aria-live="off">Inspire</span></div>`,'Seguir'],
+['Agora, mude de lugar',`<p>Escolha uma e faça já. O app espera.</p><div class="stack">${['Vou para onde tem gente','Vou lavar o rosto com água fria','Vou sair para andar um pouco','Vou deixar o celular em outro cômodo'].map(x=>`<button data-n>${x}</button>`).join('')}</div>`,'Já mudei'],
+['Você pode se aproximar',V('Assim sendo, aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.','Hebreus 4.16').replace('class="s"','style="opacity:.8"')+`<p>Este é o momento da necessidade. Jesus foi tentado e não pecou. Ele não se espanta com você.</p>`,'Seguir'],
+['Ore comigo',`<p style="font-size:20px">Jesus, eu estou sendo tentado agora.</p><p style="font-size:20px">O que essa tela promete, ela não pode me dar.</p><p style="font-size:20px">Tu és a fonte. Dá-me a tua graça nesta hora, mostra-me a saída e dá-me força para ir por ela.</p><p style="font-size:20px">Amém.</p>`,'Amém'],
+['Não fique só com isto',`<p>Uma mensagem basta: “${msgs[1]}”</p><div class="stack"><a class="b bc" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(msgs[1])}">Abrir no WhatsApp</a><button data-c="1">Copiar mensagem</button></div>`,'Seguir'],
+['Como você está agora?',`<div class="stack"><button data-f="hoje">Estou mais firme</button><button data-r>Ainda está forte</button><button data-f="caiu">Eu caí</button></div>`,'']];
+function calma(foco){limpa();const [t,h,b]=al[passo];$('calm').innerHTML=`<div class="calm" role="dialog" aria-modal="true" aria-label="Alívio"><section><header><button data-f="hoje">Sair</button><button data-s aria-pressed="${!!ac}">Som de água: ${ac?'ligado':'desligado'}</button></header><div class="steps" role="img" aria-label="Passo ${passo+1} de ${al.length}">${al.map((_,i)=>`<i class="${i<=passo?'on':''}"></i>`).join('')}</div><div class="mid"><h1 tabindex="-1" id="ct">${t}</h1>${h}</div>${b?`<button class="bc" data-n>${b}</button>`:''}</section></div>`;
+if(foco)$('ct').focus({preventScroll:true});
+if(!passo){const ciclo=()=>{const p=$('pool');if(!p)return;p.className='pool in';$('fala').textContent='Inspire';tm=[setTimeout(()=>{p.className='pool out';$('fala').textContent='Solte'},4000),setTimeout(ciclo,10000)]};tm=[setTimeout(ciclo,60)]}}
+
+let ant='';
+function rota(){let h=location.hash.slice(1)||'hoje',m;
+const fora=h==='alivio';$('m').inert=fora;document.querySelector('nav').inert=fora;
+if(fora){passo=0;if(!ant){$('m').innerHTML=tela.hoje();menu()}ant=h;calma(1);return}
+limpa();agua(0);$('calm').innerHTML='';let html;
+if(tela[h]){html=tela[h]();aba=nomes[h]?h:'hoje'}
+else if((m=/^dia-([1-7])$/.exec(h))){html=dia(+m[1]);aba='hoje'}
+else if((m=/^v-(\w+)$/.exec(h))&&art[m[1]]){const a=art[m[1]];html=T('verdade',a.t,'Verdade')+a.h();aba='verdade'}
+else if(pag[h]){const p=pag[h];html=T(p.v,p.t,nomes[p.v])+p.h();aba=p.v}
+else{h='hoje';html=tela.hoje();aba='hoje'}
+$('m').innerHTML=html;menu();if(ant){scrollTo(0,0);$('m').focus({preventScroll:true})}ant=h}
+
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if('d'in d){const n=+d.d;S.d=S.d.includes(n)?S.d.filter(x=>x!==n):[...S.d,n];salva();const y=scrollY;$('m').innerHTML=dia(n);scrollTo(0,y);document.querySelector(`[data-d="${n}"]`).focus({preventScroll:true})}
+else if('c'in d){let ok=1;try{await navigator.clipboard.writeText(msgs[d.c])}catch(x){ok=0}b.textContent=ok?'Mensagem copiada':'Selecione o texto acima para copiar'}
+else if('n'in d){passo++;calma(1)}
+else if('r'in d){passo=1;calma(1)}
+else if('f'in d)location.hash=d.f;
+else if('s'in d){agua(!ac);b.setAttribute('aria-pressed',!!ac);b.textContent='Som de água: '+(ac?'ligado':'desligado')}});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='guardar')S.g=t.checked?1:0;else if(t.dataset.b){const i=+t.dataset.b;S.b=t.checked?[...S.b,i]:S.b.filter(x=>x!==i)}else return;salva()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash==='#alivio')location.hash='hoje'});
+addEventListener('hashchange',rota);
+$('side').innerHTML=cena.replace(/id="(ceu|ag)"/g,'id="$1b"').replace(/url\(#(ceu|ag)\)/g,'url(#$1b)')+'<p>Refúgio</p>';
+const hot=window.claude&&window.claude.hot;
+const boot=d=>{if(d&&d.S)S=d.S;rota()};
+if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
+if(hot&&hot.ready)hot.ready(boot);else boot(hot&&hot.data);
+}
+</script></body></html>
