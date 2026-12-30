@@ -9,7 +9,8 @@ Site: https://sandrocopolla.github.io/refugio/
 ## O que já existe
 - **Hoje**: trilha de 30 dias. Completa em texto; falta o áudio. Termina em **O próximo passo**, com o convite do evangelho.
 - **Perguntas iniciais**, **Como você está hoje?**, **Meu plano** (aparece no Alívio) e **Lembrete diário** (agenda do celular).
-- **Trilha do casal**: 30 dias a dois, em texto (`casais` em `index.html`).
+- **Trilha do solteiro**: 30 dias, em texto (`solo` em `index.html`).
+- **Trilha do casal** (fora dos menus por enquanto): 30 dias a dois, em texto (`casais` em `index.html`).
 - **Aviso da hora difícil**: evento semanal na agenda do celular e aviso na tela Hoje.
 - **Meu diário**: três perguntas, cifrado com senha, só no aparelho.
 - **Alívio**: respirar, mudar de lugar, ler a Palavra, orar, chamar alguém.
