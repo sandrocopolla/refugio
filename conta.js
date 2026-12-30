@@ -7,8 +7,8 @@ const ABERTA=0,TESTE=/[?&]teste\b/.test(location.search);
 const PLANOS={
 anual:{n:'Anual',v:'R$ 119,90',u:'por ano',d:'Cerca de R$ 9,99 por mês, cobrado uma vez por ano.',r:x=>x.setFullYear(x.getFullYear()+1)},
 mensal:{n:'Mensal',v:'R$ 14,90',u:'por mês',d:'Cobrado todo mês. Cancele quando quiser.',r:x=>{const d=x.getDate();x.setDate(1);x.setMonth(x.getMonth()+1);x.setDate(Math.min(d,new Date(x.getFullYear(),x.getMonth()+1,0).getDate()))}}};
-// Sempre livre: Alívio, queda, ajuda, 7 primeiros dias, capas das trilhas e o dia que fala de buscar ajuda.
-const PAGO=/^(dia-(?:[89]|[12]\d|30)|solteiro-\d+|tr-(?!fuga-8$)[a-z]+-\d+|v-\w+|leitura|diario|meu-alivio)$/;
+// Sempre livre: Alívio, queda, ajuda, 7 primeiros dias, capas das trilhas e os dias que falam de buscar ajuda.
+const PAGO=/^(dia-(?:[89]|[12]\d|30)|solteiro-\d+|tr-(?!(?:fuga|estresse)-8$)[a-z]+-\d+|v-\w+|leitura|diario|meu-alivio)$/;
 
 function iniciaConta({pag,P,L,$,rota,temMeu}){
 // vive só na memória: some ao fechar ou recarregar

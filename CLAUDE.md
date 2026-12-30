@@ -17,7 +17,7 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - Sempre grátis: Alívio, "Eu caí", Ajuda, "Para quem descobriu" e os 7 primeiros dias.
 - Sem contagem regressiva nem pressão para assinar.
 - Assinatura (`conta.js`): R$ 14,90 por mês ou R$ 119,90 por ano. Login por link no e-mail, sem senha. A conta guarda só o e-mail e a situação da assinatura; nunca respostas, dias, diário nem uso. E-mail, fatura e extrato só dizem "Refúgio", nunca o assunto.
-- Nunca trancar: Alívio, "Eu caí", Ajuda, "Para quem descobriu", os 7 primeiros dias, `tr-fuga-8` e o diário de quem já escreveu nele.
+- Nunca trancar: Alívio, "Eu caí", Ajuda, "Para quem descobriu", os 7 primeiros dias, `tr-fuga-8` e `tr-estresse-8` (dias de buscar ajuda) e o diário de quem já escreveu nele.
 - Cancelar deve ser tão fácil quanto assinar. Não ligar `ABERTA` sem servidor, pagamento e proteção do conteúdo.
 
 ## Privacidade
