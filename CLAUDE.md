@@ -33,6 +33,7 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - O Refúgio existe para ajudar quem luta contra a pornografia a se libertar. Não criar trilha para o cônjuge ferido: para ele há só a página "Para quem descobriu".
 - É para homens e mulheres: os textos falam aos dois. O adultério é tratado a partir de Mateus 5.27-28; nunca dizer que toda pessoa que vê pornografia vai trair.
 - O passo do dia abre com algo prático: tempo, título e três ações (`PR` e `PS`), sem versículo. A leitura e o texto bíblico ficam em "Entenda este passo". Ações concretas, seguras e possíveis no mesmo dia.
+- Na tela Hoje o caminho fica no escuro, e acende só cada dia concluído (`rio()`), sem linha de sequência.
 - `img/noite.jpg`: gerada por IA para o Refúgio e retocada; sem vela, cruz, pessoas ou texto.
 - Visual: o app é escuro (a noite) e só as trilhas são claras (`.luz`, o amanhecer, Provérbios 4.18). A luz é Cristo, não o esforço; o céu clareia pelo número do dia, nunca pelo desempenho da pessoa.
 - O app é individual: fala só com quem luta e está tentando parar. Procurar um pastor ou irmão é convite, nunca condição nem cobrança.
