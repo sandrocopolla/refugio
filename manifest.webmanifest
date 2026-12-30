@@ -7,8 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b4650",
-  "theme_color": "#0b4650",
+  "background_color": "#04141a",
+  "theme_color": "#04141a",
   "icons": [
     {"src": "logo/refugio-icone-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "logo/refugio-icone-512.png", "sizes": "512x512", "type": "image/png"},

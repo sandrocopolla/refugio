@@ -31,6 +31,8 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 
 ## Foco
 - O Refúgio existe para ajudar quem luta contra a pornografia a se libertar. Não criar trilha para o cônjuge ferido: para ele há só a página "Para quem descobriu".
+- É para homens e mulheres: os textos falam aos dois. O adultério é tratado a partir de Mateus 5.27-28; nunca dizer que toda pessoa que vê pornografia vai trair.
+- Visual: o app é escuro (a noite) e só as trilhas são claras (`.luz`, o amanhecer, Provérbios 4.18). A luz é Cristo, não o esforço; o céu clareia pelo número do dia, nunca pelo desempenho da pessoa.
 - O app é individual: fala só com quem luta e está tentando parar. Procurar um pastor ou irmão é convite, nunca condição nem cobrança.
 - A trilha do casal está fora dos menus (decisão do autor); o texto ficou em `casais`. Não religar sem ele pedir.
 - Trilha do solteiro: nunca prometer casamento, nem tratar a vida de solteiro como espera ou sobra.
