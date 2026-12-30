@@ -15,7 +15,7 @@
 <style>
 @font-face{font-family:Figtree;font-weight:400 700;font-display:swap;src:url(fonts/figtree.woff2) format('woff2')}
 @font-face{font-family:Gabarito;font-weight:500 700;font-display:swap;src:url(fonts/gabarito.woff2) format('woff2')}
-:root{color-scheme:light dark;--bg:light-dark(#f1f8f5,#06252a);--card:light-dark(#fff,#0c343a);--ink:light-dark(#0b3036,#e6f4f0);--soft:light-dark(#456469,#a3c4c3);--line:light-dark(#cfe2dd,#1d4b51);--deep:#0b4650;--water:light-dark(#0f8c8c,#5fd0c5);--foam:light-dark(#d5eee8,#124249);--coral:#ff7352;--onc:#2b0c04}
+:root{color-scheme:light dark;--bg:light-dark(#f1f8f5,#06252a);--card:light-dark(#fff,#0c343a);--ink:light-dark(#0b3036,#e6f4f0);--soft:light-dark(#456469,#a3c4c3);--line:light-dark(#cfe2dd,#1d4b51);--deep:#0b4650;--water:light-dark(#0f8c8c,#5fd0c5);--foam:light-dark(#d5eee8,#124249);--coral:#ff7352;--onc:#2b0c04;--pri:light-dark(#0b4650,#8fe3d6);--onp:light-dark(#fff,#06252a);--n1:light-dark(#79cdbf,#071b2c);--n2:light-dark(#e9f2d8,#1d5460);--n3:light-dark(#9fd3c4,#1b4c58);--n4:light-dark(#5fa9a0,#164350);--n5:light-dark(#2d7f7d,#103a45);--n6:light-dark(#246f70,#0d333e);--sol:light-dark(#fff6dc,#f3ead0);--est:light-dark(transparent,#e6f4f0);--mk:light-dark(#06343b,#fff)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -23,11 +23,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system
 h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
 h1{font-size:34px}h2{font-size:23px;margin:32px 0 12px}h3{font-size:19px;line-height:1.25}
 p{margin:0 0 14px}a{color:var(--water)}small,.s{font-size:14px;color:var(--soft);line-height:1.5}
-button,.b{font:600 17px/1.2 Figtree,sans-serif;min-height:50px;padding:14px 20px;border:0;border-radius:16px;background:var(--deep);color:#fff;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;text-align:center}
+button,.b{font:600 17px/1.2 Figtree,sans-serif;min-height:50px;padding:14px 20px;border:0;border-radius:16px;background:var(--pri);color:var(--onp);cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;text-align:center}
 .b2{background:var(--foam);color:var(--ink)}.bc{background:var(--coral);color:var(--onc)}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 main{max-width:620px;margin:0 auto;padding:0 20px calc(120px + env(safe-area-inset-bottom,0px))}
-main:focus{outline:0}
+main:focus,#ct:focus{outline:0}
 .hero{margin:0 -20px;position:relative;color:#fff;background:#0b4650;overflow:hidden}
 .hero svg{display:block;width:100%;height:clamp(220px,34vh,320px)}
 .hero div{padding:2px 20px 24px}
@@ -50,9 +50,9 @@ nav a{display:grid;justify-items:center;gap:3px;padding:10px 0;color:var(--soft)
 nav a[aria-current]{color:var(--water)}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 nav .al{color:var(--ink);padding-top:0}nav .al i{width:62px;height:62px;border-radius:50%;background:var(--coral);color:var(--onc);display:grid;place-items:center;margin-top:-22px;border:5px solid var(--card)}nav .al svg{width:28px;height:28px}
-label.c{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.c .s{display:block;margin-top:2px}label.c{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
 input[type=checkbox]{width:24px;height:24px;accent-color:var(--water);margin:2px 0}
-.hero .mk{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:20px;color:#06343b}.mk{display:flex;align-items:center;gap:10px;font:700 21px/1 Gabarito,Figtree,sans-serif;margin:0}.hero .mk svg,.mk svg{width:38px;height:38px;flex:none}.m2{margin-bottom:22px}
+.hero .mk{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:20px;color:var(--mk)}.mk{display:flex;align-items:center;gap:10px;font:700 21px/1 Gabarito,Figtree,sans-serif;margin:0}.hero .mk svg,.mk svg{width:38px;height:38px;flex:none}.m2{margin-bottom:22px}
 .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.chips .b{padding:12px 10px;min-height:52px;font-size:16px}
 .op button{justify-content:flex-start;text-align:left}.lnk{background:none;color:var(--water);text-decoration:underline;width:auto;padding:8px 0;min-height:44px}
 .f{display:block;margin:0 0 20px;font-weight:600}.f span{display:block;font-weight:400}.f input,.f select{display:block;width:100%;min-height:50px;margin-top:8px;padding:12px 14px;font:400 17px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--soft);border-radius:14px}
@@ -62,7 +62,7 @@ input[type=checkbox]{width:24px;height:24px;accent-color:var(--water);margin:2px
 .calm>section{min-height:100%;max-width:520px;margin:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 24px calc(28px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
 .calm header{display:flex;justify-content:space-between;gap:8px}.calm header>*{width:auto;min-height:44px;padding:8px 14px;background:#ffffff1f;color:#fff;font-size:15px}
 .calm .mid{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 0}
-.calm h1{margin-bottom:16px}.calm .stack button,.calm .stack .b{background:#ffffff1f}.calm .stack .bc{background:var(--coral);color:var(--onc)}
+.calm h1{margin-bottom:16px}.calm .stack button,.calm .stack .b{background:#ffffff1f;color:#fff}.calm .stack .bc{background:var(--coral);color:var(--onc)}
 .steps{display:flex;gap:6px;margin-top:16px}.steps i{flex:1;height:4px;border-radius:2px;background:#ffffff33}.steps .on{background:#8fe3d6}
 .pool{width:min(68vw,270px);aspect-ratio:1;margin:18px auto;position:relative;display:grid;place-items:center;font:600 28px Gabarito,sans-serif}
 .pool i{position:absolute;inset:0;border-radius:50%;background:#5fd0c5;opacity:.2;transform:scale(.5);transition:transform 4s ease-in-out}.pool i+i{inset:14%;opacity:.35}.pool i+i+i{inset:28%;opacity:.55}
@@ -79,12 +79,12 @@ input[type=checkbox]{width:24px;height:24px;accent-color:var(--water);margin:2px
 {
 const $=i=>document.getElementById(i);
 const cena=`<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
-<linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#79cdbf"/><stop offset="1" stop-color="#e9f2d8"/></linearGradient>
+<linearGradient id="ceu" x2="0" y2="1"><stop stop-color="var(--n1)"/><stop offset="1" stop-color="var(--n2)"/></linearGradient>
 <linearGradient id="ag" x2="0" y2="1"><stop stop-color="#ffb27a"/><stop offset="1" stop-color="#fff0c4"/></linearGradient></defs>
-<path fill="url(#ceu)" d="M0 0h600v400H0z"/><circle cx="455" cy="92" r="34" fill="#fff6dc"/>
-<path fill="#9fd3c4" d="M0 170C80 110 130 90 190 130S300 190 370 130 520 90 600 150V400H0z"/>
-<path fill="#5fa9a0" d="M0 220C70 160 140 150 210 190S330 240 420 180 560 170 600 200V400H0z"/>
-<path fill="#2d7f7d" d="M0 235C90 200 170 205 240 235L262 400H0z"/><path fill="#246f70" d="M600 215C520 190 440 215 375 240L330 400H600z"/>
+<path fill="url(#ceu)" d="M0 0h600v400H0z"/><circle cx="455" cy="92" r="34" fill="var(--sol)"/><g fill="var(--est)"><circle cx="250" cy="40" r="2.2"/><circle cx="300" cy="78" r="1.6"/><circle cx="338" cy="30" r="1.8"/><circle cx="385" cy="64" r="2.2"/><circle cx="415" cy="28" r="1.5"/><circle cx="515" cy="40" r="2"/><circle cx="560" cy="84" r="1.7"/><circle cx="530" cy="112" r="1.4"/></g>
+<path fill="var(--n3)" d="M0 170C80 110 130 90 190 130S300 190 370 130 520 90 600 150V400H0z"/>
+<path fill="var(--n4)" d="M0 220C70 160 140 150 210 190S330 240 420 180 560 170 600 200V400H0z"/>
+<path fill="var(--n5)" d="M0 235C90 200 170 205 240 235L262 400H0z"/><path fill="var(--n6)" d="M600 215C520 190 440 215 375 240L330 400H600z"/>
 <path fill="#175c62" d="M172 300C176 236 206 172 262 146c30-14 64-12 92 8 46 32 70 88 76 146z"/><path fill="#2f8684" d="M172 300C176 236 206 172 262 146c30-14 64-12 92 8l-34 22-42 6-30 44-22 74z"/>
 <path fill="#0b4048" d="M250 300c-2-52 12-92 50-94 40-2 56 42 54 94z"/><path fill="url(#ag)" d="M264 300c-2-42 8-78 37-80 31-2 42 38 40 80z"/>
 <path fill="#ffe9b8" d="M264 298h77c14 26 40 48 74 74H176c44-22 76-46 88-74z"/><path fill="#ffd694" d="M264 298h22c-8 28-32 52-62 74h-48c44-22 76-46 88-74z"/>
@@ -381,10 +381,14 @@ ${pronto()?'':`<div class="box"><h3>É a sua primeira vez aqui?</h3><p style="ma
 ${V('Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.','Salmo 46.1')}<h2>O caminho de 30 dias</h2>${rio()}<p class="s"><a href="#trilha">Ver os títulos dos 30 dias</a></p>
 <h2>${pronto()?'Para você':'Para ler hoje'}</h2>${L(pronto()?indicados():[['v-casamento',art.casamento.t,art.casamento.d],['conjuge','Descobri que ele ou ela consome','Para o marido ou a esposa que está sofrendo'],['barreiras','Proteger o caminho','Barreiras simples para o seu celular']])}`},
 comecar(){return pergunta()},
-trilha(){return T('hoje','Os 30 dias','Hoje')+L(dias.map((d,i)=>['dia-'+(i+1),`${i+1}. ${d.t}`,S.d.includes(i+1)?'Concluído':d.v[1]]))},
+trilha(){return T('hoje','Os 30 dias','Hoje')+[['Voltar para a fonte',1,7],['Guardar o coração',8,14],['Levantar e amar',15,21],['Um novo caminho',22,30]].map(([n,a,b])=>`<h2>${n}</h2><p class="s">Dias ${a} a ${b}</p>`+L(dias.slice(a-1,b).map((d,i)=>['dia-'+(a+i),`${a+i}. ${d.t}`,S.d.includes(a+i)?'Concluído':d.v[1]]))).join('')},
 verdade(){const g=[...new Set(Object.values(art).map(a=>a.g))];return`<div class="top"><h1>Verdade</h1><p style="margin:12px 0 0">O que a pornografia faz com a vida, o casamento e a família. Com pesquisas, com os limites delas e à luz da Bíblia.</p></div>`+g.map(x=>`<h2>${x}</h2>`+L(Object.entries(art).filter(e=>e[1].g===x).map(([k,a])=>['v-'+k,a.t,a.d]))).join('')+`<h2>Transparência</h2>`+L([['pesquisas','Como lemos as pesquisas','Fontes e limites']])},
 juntos(){return`<div class="top"><h1>Juntos</h1></div>`+V('Confessem os seus pecados uns aos outros e orem uns pelos outros para serem curados.','Tiago 5.16')+`<h2>Chame alguém para caminhar com você</h2>`+manda(0)+`<h2>Quatro perguntas para toda semana</h2><ol><li>Como foi a sua semana diante de Deus?</li><li>O que você viu ou procurou que não quer me contar?</li><li>O que veio antes: cansaço, solidão, raiva?</li><li>Como posso orar e ajudar nesta semana?</li></ol><h2>Para a sua casa</h2>`+L([['conjuge','Para quem descobriu','A dor do marido ou da esposa'],['contar','Contar ao cônjuge','Como falar a verdade com amor'],['pais','Conversar com os filhos','Frases prontas para cada idade']])},
-mais(){return`<div class="top"><p class="mk m2">${marca}Refúgio</p><h1>Mais</h1></div>`+L([['meu-plano','Meu plano','O que fazer na hora difícil'],['lembrete','Lembrete diário','Na agenda do celular, com título neutro'],['orar','Orar','Orações curtas para horas difíceis'],['continuar','O próximo passo','O convite de Jesus e como seguir em frente'],['barreiras','Proteger o caminho','Barreiras para o celular e a casa'],['caiu','Eu caí. E agora?','O caminho de volta'],['ajuda','Ajuda','Emergência, violência e acompanhamento'],['comecar','Perguntas iniciais','Por onde começar'],['privacidade','O que fica guardado','A sua privacidade'],['plano','Assinatura','O que é grátis e o que é pago']])+`<p class="s" style="margin-top:28px">Conteúdo para maiores de 18 anos. Este app oferece apoio espiritual e informação; não faz diagnóstico nem substitui tratamento.</p><p class="s">Textos bíblicos: Nova Versão Internacional (NVI), © Biblica, Inc.</p>`}};
+mais(){return`<div class="top"><p class="mk m2">${marca}Refúgio</p><h1>Mais</h1></div>`+[['Para a luta',[['meu-plano','Meu plano','O que fazer na hora difícil'],['barreiras','Proteger o caminho','Barreiras para o celular e a casa'],['caiu','Eu caí. E agora?','O caminho de volta'],['ajuda','Ajuda','Emergência, violência e acompanhamento']]],
+['Para cada dia',[['lembrete','Lembrete diário','Na agenda do celular, com título neutro'],['orar','Orar','Orações curtas para horas difíceis'],['continuar','O próximo passo','O convite de Jesus e como seguir em frente']]],
+['O app',[['comecar','Perguntas iniciais','Por onde começar'],['privacidade','O que fica guardado','A sua privacidade'],['plano','Assinatura','O que é grátis e o que é pago']]]].map(([t,l])=>`<h2>${t}</h2>`+L(l)).join('')+`<p class="s" style="margin-top:28px">Conteúdo para maiores de 18 anos. Este app oferece apoio espiritual e informação; não faz diagnóstico nem substitui tratamento.</p><p class="s">Textos bíblicos: Nova Versão Internacional (NVI), © Biblica, Inc.</p>`}};
+const PASSO={casamento:['contar','Contar ao cônjuge','Como falar a verdade com amor'],satisfacao:['dia-18','O sexo como presente de Deus','Dia 18 da trilha'],distancia:['conjuge','Para quem descobriu','A dor do marido ou da esposa'],filhos:['pais','Conversar com os filhos','Frases prontas para cada idade'],tela:['dia-12','Pessoas, não imagens','Dia 12 da trilha'],vicio:['meu-plano','Meu plano','O que fazer na hora difícil'],alma:['dia-1','A sede por trás','Dia 1 da trilha']};
+const segue=k=>{const a=Object.keys(art),n=a[(a.indexOf(k)+1)%a.length];return`<h2>E agora?</h2>`+L([PASSO[k],['v-'+n,art[n].t,'Próxima leitura']])};
 const dia=n=>{const d=dias[n-1],f=S.d.includes(n);return T('hoje',d.t,'Hoje').replace('<h1>',`<p class="s" style="margin:4px 0 6px">Dia ${n} de 30</p><h1>`)+V(...d.v)+`<div style="height:14px"></div>`+P(d.r)+`<div class="box"><h3>Um passo para hoje</h3><p style="margin-top:8px">${d.a}</p></div><h2>Ore comigo</h2><p>${d.o}</p><div class="stack"><button data-d="${n}" ${f?'class="b2"':''}>${f?'Concluído. Desfazer':'Concluir o dia '+n}</button>${f&&n<dias.length?`<a class="b" href="#dia-${n+1}">Ir para o dia ${n+1}</a>`:''}${n===30?`<a class="b ${f?'':'b2'}" href="#continuar">Dar o próximo passo</a>`:''}</div>`};
 
 const ic={hoje:'<path d="M3 20c0-9 4-15 9-15s9 6 9 15zM9 20c0-5 1-8 3-8s3 3 3 8"/>',verdade:'<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',alivio:'<path d="M3 9c3-3 6-3 9 0s6 3 9 0M3 16c3-3 6-3 9 0s6 3 9 0"/>',juntos:'<circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M16 14c3 0 6 2 6 5"/>',mais:'<path d="M4 7h16M4 12h16M4 17h16"/>'};
@@ -416,7 +420,7 @@ if(h==='comecar'&&ant!==h)qi=0;
 if(h==='caminho'&&!pronto())h='comecar';
 if(tela[h]){html=tela[h]();aba=nomes[h]?h:'hoje'}
 else if((m=/^dia-(\d+)$/.exec(h))&&dias[m[1]-1]){html=dia(+m[1]);aba='hoje'}
-else if((m=/^v-(\w+)$/.exec(h))&&art[m[1]]){const a=art[m[1]];html=T('verdade',a.t,'Verdade')+a.h();aba='verdade'}
+else if((m=/^v-(\w+)$/.exec(h))&&art[m[1]]){const a=art[m[1]];html=T('verdade',a.t,'Verdade')+a.h()+segue(m[1]);aba='verdade'}
 else if((m=/^estou-(\w+)$/.exec(h))&&EST[m[1]]){html=estou(EST[m[1]]);aba='hoje'}
 else if(pag[h]){const p=pag[h];html=T(p.v,p.t,nomes[p.v])+p.h();aba=p.v}
 else{h='hoje';html=tela.hoje();aba='hoje'}
