@@ -21,3 +21,6 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - Nunca registrar nem enviar quedas ou o uso do Alívio.
 - Os passos só ficam no aparelho, e só se a pessoa permitir.
 - No celular aparece apenas "Refúgio".
+
+## Ao mudar o app
+- Aumentar `V` em `sw.js`, que precisa continuar começando com `refugio-`.
