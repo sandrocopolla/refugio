@@ -40,6 +40,6 @@ As telas estão prontas: planos, entrar, pagamento, minha conta e termos. Para v
 Falta, antes de vender:
 
 1. CNPJ e conta na empresa de pagamento (cartão e Pix Automático).
-2. Servidor: envio do link por e-mail, conta, aviso de pagamento e cancelamento.
+2. Servidor: conta com e-mail e senha, link para trocar a senha, aviso de pagamento e cancelamento.
 3. Conteúdo pago entregue pelo servidor só a quem assina, e repositório privado. Hoje os textos são públicos.
 4. Termos e política de privacidade lidos por um advogado; permissão da Biblica para a NVI.

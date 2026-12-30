@@ -16,8 +16,9 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - Só para maiores de 18 anos.
 - Sempre grátis: Alívio, "Eu caí", Ajuda, "Para quem descobriu" e os 7 primeiros dias.
 - Sem contagem regressiva nem pressão para assinar.
-- Assinatura (`conta.js`): R$ 14,90 por mês ou R$ 119,90 por ano. Login por link no e-mail, sem senha. A conta guarda só o e-mail e a situação da assinatura; nunca respostas, dias, diário nem uso. E-mail, fatura e extrato só dizem "Refúgio", nunca o assunto.
+- Assinatura (`conta.js`): R$ 14,90 por mês ou R$ 119,90 por ano. Login com e-mail e senha para abrir o app; Alívio, "Eu caí", Ajuda e "Para quem descobriu" abrem sem conta. A conta guarda só o e-mail e a situação da assinatura; nunca respostas, dias, diário, uso nem se a pessoa é homem ou mulher. E-mail, fatura e extrato só dizem "Refúgio", nunca o assunto.
 - Nunca trancar: Alívio, "Eu caí", Ajuda, "Para quem descobriu", os 7 primeiros dias, `tr-fuga-8`, `tr-estresse-8` e `tr-mente-7` (dias de buscar ajuda) e o diário de quem já escreveu nele.
+- Homem ou mulher (`S.q.sexo`) escolhe a voz guia (`voz1()`), que a pessoa pode trocar (`S.q.voz`). Fica só no aparelho. Os áudios precisam das duas vozes.
 - Cancelar deve ser tão fácil quanto assinar. Não ligar `ABERTA` sem servidor, pagamento e proteção do conteúdo.
 
 ## Privacidade
