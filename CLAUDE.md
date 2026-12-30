@@ -35,6 +35,7 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - O passo do dia abre com algo prático: tempo, título e três ações (`PR` e `PS`), sem versículo. A leitura e o texto bíblico ficam em "Entenda este passo". Ações concretas, seguras e possíveis no mesmo dia.
 - Na tela Hoje o caminho fica no escuro, e acende só cada dia concluído (`rio()`), sem linha de sequência.
 - `img/noite.jpg`: gerada por IA para o Refúgio e retocada; sem vela, cruz, pessoas ou texto.
+- Trilhas por motivo (`trilhas.js`): desejo, estresse, fuga (tristeza, solidão, raiva), tédio, mente (curiosidade e fantasia) e casado, 30 dias cada. O motivo explica, não desculpa. A trilha do casado fala da parte de quem lê, nunca culpa o cônjuge nem pressiona por intimidade. O progresso (`S.m`) só é gravado se a pessoa permitir.
 - Visual: o app é escuro (a noite) e só as trilhas são claras (`.luz`, o amanhecer, Provérbios 4.18). A luz é Cristo, não o esforço; o céu clareia pelo número do dia, nunca pelo desempenho da pessoa.
 - O app é individual: fala só com quem luta e está tentando parar. Procurar um pastor ou irmão é convite, nunca condição nem cobrança.
 - A trilha do casal está fora dos menus (decisão do autor); o texto ficou em `casais`. Não religar sem ele pedir.
