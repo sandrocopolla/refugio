@@ -5,8 +5,8 @@
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Refúgio"><meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Refúgio"><meta property="og:description" content="Um passo por dia, perto de Deus.">
-<meta property="og:url" content="https://sandrocopolla.github.io/refugio/"><meta property="og:image" content="https://sandrocopolla.github.io/refugio/thumb.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Refúgio: um abrigo iluminado na rocha, entre montanhas">
+<meta property="og:url" content="https://sandrocopolla.github.io/refugio/"><meta property="og:image" content="https://sandrocopolla.github.io/refugio/thumb.jpg?v=2">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Refúgio: um abrigo com a porta iluminada, no meio da noite">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="logo/refugio-icone-180.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -518,7 +518,7 @@ pag.casal={v:'mais',t:'Trilha do casal',h:()=>{const p=casais.findIndex((_,i)=>!
 /* ---------- trilhas por motivo (trilhas.js) ---------- */
 const feitosM=k=>S.m[k]||[];
 const MOT={cansaco:'estresse',solidao:'fuga',raiva:'fuga',vergonha:'fuga',tedio:'tedio',nsei:'desejo'};
-const passoM=(k,n)=>{const c=TR[k],d=c.d[n-1],f=feitosM(k).includes(n);return aurora(n)+T('tr-'+k,d.t,c.t).replace('<h1>',`<p class="s" style="margin:4px 0 6px">Dia ${n} de 30</p><h1>`)+faca(d)+`<h2>Ore comigo</h2><p>${d.o}</p><div class="stack"><button data-m="${k}-${n}" ${f?'class="b2"':''}>${f?'Concluído. Desfazer':'Concluir o dia '+n}</button>${f&&n<30?`<a class="b" href="#tr-${k}-${n+1}">Ir para o dia ${n+1}</a>`:''}${n===30?`<a class="b ${f?'':'b2'}" href="#continuar">Dar o próximo passo</a>`:''}</div>`+(f?luzBox('Quer manter este dia marcado?'):'')+entenda(d)+`<p><a href="#diario">Escrever no meu diário</a></p>`};
+const passoM=(k,n)=>{const c=TR[k],d=c.d[n-1],f=feitosM(k).includes(n);return aurora(n)+T('tr-'+k,d.t,c.t).replace('<h1>',`<p class="s" style="margin:4px 0 6px">Dia ${n} de 30</p><h1>`)+faca(d)+`<h2>Ore comigo</h2><p>${d.o}</p><div class="stack"><button data-m="${k}-${n}" ${f?'class="b2"':''}>${f?'Concluído. Desfazer':'Concluir o dia '+n}</button>${f&&n<30?`<a class="b" href="#tr-${k}-${n+1}">Ir para o dia ${n+1}</a>`:''}${n===30?`<a class="b ${f?'':'b2'}" href="#continuar">Dar o próximo passo</a>`:''}</div>`+(f?luzBox('Quer manter este dia marcado?'):'')+entenda(d)+(k==='fuga'?`<p>Está pesado demais hoje? <a href="#ajuda">Veja onde buscar ajuda</a></p>`:'')+`<p><a href="#diario">Escrever no meu diário</a></p>`};
 const capaM=k=>{const c=TR[k],p=c.d.findIndex((_,i)=>!feitosM(k).includes(i+1))+1;return aurora(15)+T('trilhas',c.t,'As trilhas')+P(c.i)+`<a class="b" href="#tr-${k}-${p||1}">${p===1?'Começar o dia 1':p?'Continuar no dia '+p:'Rever desde o começo'}</a>`+semanas(c.w.map((n,i)=>[n,[1,8,15,22][i],[7,14,21,30][i]]),c.d,`tr-${k}-`,feitosM(k))};
 const linhaM=k=>{const n=feitosM(k).length;return['tr-'+k,TR[k].t,n?`${n} de 30 dias feitos`:TR[k].s]};
 
