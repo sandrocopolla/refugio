@@ -16,8 +16,8 @@ Site: https://sandrocopolla.github.io/refugio/
 - **Alívio**: respirar, mudar de lugar, ler a Palavra, orar, chamar alguém.
 - **Eu caí. E agora?**: o caminho de volta. Nada é zerado nem registrado.
 - **Verdade**: 7 textos sobre vida, casamento, família e as pessoas na tela.
-- **Juntos**: pessoa de confiança, cônjuge e filhos.
-- **Mais**: orar, proteger o caminho, ajuda, privacidade, assinatura.
+- **Meu espaço**: plano, aviso, barreiras, diário, caminhada e o que fica guardado.
+- **Mais**: orar, ajuda, pedir ajuda a alguém, privacidade, assinatura.
 
 ## O que falta
 - Gravar os áudios.
