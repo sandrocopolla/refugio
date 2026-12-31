@@ -11,7 +11,7 @@ mensal:{n:'Mensal',v:'R$ 14,90',u:'por mês',d:'Cobrado todo mês. Cancele quan
 const PAGO=/^(dia-(?:[89]|[12]\d|30)|solteiro-\d+|tr-(?!(?:fuga-8|estresse-8|mente-7)$)[a-z]+-\d+|v-\w+|leitura|diario|meu-alivio)$/;
 
 // Sem entrar na conta: só o que serve a quem está em crise, a própria entrada e os textos legais.
-const SEMCONTA=/^(alivio|caiu|ajuda|conjuge|criar|entrar|senha|senha-enviada|plano|termos|privacidade)$/;
+const SEMCONTA=/^(alivio|caiu|ajuda|conjuge|criar|entrar|senha|senha-enviada|plano|termos|privacidade|cremos|continuar)$/;
 
 function iniciaConta({pag,P,L,$,rota,temMeu,sexo}){
 // vive só na memória: some ao fechar ou recarregar
