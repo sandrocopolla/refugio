@@ -1,4 +1,4 @@
-// Conta e assinatura do Refúgio.
+// Conta e assinatura do Entre Portas.
 // ABERTA = 0: nada é cobrado, ninguém entra em conta e todo o app fica aberto.
 // Com ?teste no endereço, as telas funcionam de mentira: nada é enviado, cobrado nem gravado.
 // Para abrir de verdade, faltam o servidor (login com e-mail e senha), a empresa de pagamento e a proteção
@@ -44,7 +44,7 @@ criar:{v:'hoje',t:'Criar conta',h:so(()=>c.dentro?ja():
 <fieldset class="pls dois"><legend>Você é homem ou mulher?</legend>${[['h','Homem'],['m','Mulher']].map(([k,t])=>`<label class="pl"><input type="radio" name="sexo" value="${k}" ${sexo()===k?'checked':''}><span><b>${t}</b></span></label>`).join('')}</fieldset>
 <p class="s">A voz guia seguirá esta escolha, e você pode trocar depois. Ela fica neste aparelho, não na conta.</p>
 <label class="c"><input type="checkbox" id="c18"><span>Tenho 18 anos ou mais e li os <a href="#termos">termos</a> e <a href="#privacidade">o que fica guardado</a></span></label>
-<p id="cM" role="alert"></p><button>Criar conta</button></form><p><a href="#entrar">Já tenho conta</a></p>`+P(['Se outra pessoa lê os seus e-mails, use um endereço só seu. As nossas mensagens chegam em nome de Refúgio e não falam do assunto do app.']))},
+<p id="cM" role="alert"></p><button>Criar conta</button></form><p><a href="#entrar">Já tenho conta</a></p>`+P(['Se outra pessoa lê os seus e-mails, use um endereço só seu. As nossas mensagens chegam em nome de Entre Portas e não falam do assunto do app.']))},
 
 entrar:{v:'hoje',t:'Entrar',h:so(()=>c.dentro?ja():
 `<form id="fEmail" novalidate>${campoE()}${campoS('current-password','Sua senha')}<p id="cM" role="alert"></p><button>Entrar</button></form><p><a href="#senha">Esqueci a senha</a></p><p><a href="#criar">Criar uma conta</a></p>`)},
@@ -56,7 +56,7 @@ senha:{v:'entrar',t:'Esqueci a senha',h:so(()=>P(['Escreva o e-mail da sua conta
 pagar:{v:'plano',t:'Pagamento',h:so(()=>{if(assina())return`<a class="b" href="#conta">Ver a minha conta</a>`;const p=PLANOS[c.escolha],d=new Date;p.r(d);
 return`<div class="box"><h3>Plano ${p.n.toLowerCase()}</h3><p class="preco">${p.v} <small>${p.u}</small></p><p>Hoje: ${p.v}. Próxima cobrança em ${data(d)}, até você cancelar.</p><p><a href="#plano">Trocar de plano</a></p></div>
 <form id="fPagar"><fieldset class="pls"><legend>Como você quer pagar?</legend><label class="pl"><input type="radio" name="meio" value="pix" ${c.meio==='pix'?'checked':''}><span><b>Pix Automático</b><small>Você autoriza uma vez no app do seu banco.</small></span></label><label class="pl"><input type="radio" name="meio" value="cartao" ${c.meio==='cartao'?'checked':''}><span><b>Cartão de crédito</b><small>A cobrança renova no mesmo cartão.</small></span></label></fieldset><button>Simular o pagamento de ${p.v}</button></form>`+
-P(['O pagamento será feito na página da empresa de pagamento. O Refúgio não vê nem guarda o número do seu cartão.','Na fatura ou no extrato, o nome não deve falar do assunto do app.'])})},
+P(['O pagamento será feito na página da empresa de pagamento. O Entre Portas não vê nem guarda o número do seu cartão.','Na fatura ou no extrato, o nome não deve falar do assunto do app.'])})},
 
 conta:{v:'mais',t:'Minha conta',h:so(()=>{if(!c.dentro)return P(['Entre para ver a sua assinatura.'])+`<div class="stack"><a class="b" href="#entrar">Entrar</a><a class="b b2" href="#plano">Conhecer a assinatura</a></div>`;
 const p=PLANOS[c.plano];
@@ -72,7 +72,7 @@ termos:{v:'plano',t:'Termos da assinatura',h:()=>faixa()+P(['Este é um rascunho
 <h2>Cancelamento</h2><p>Você cancela na sua conta, a qualquer momento, sem explicar o motivo. O acesso continua até o fim do período já pago.</p>
 <h2>Desistência</h2><p>Nos 7 primeiros dias depois de assinar, você pode desistir e receber de volta tudo o que pagou, como garante o Código de Defesa do Consumidor.</p>
 <h2>Se a assinatura acabar</h2><p>O Alívio, a Ajuda e tudo o que é grátis continuam abertos. O que você escreveu no diário continua seu: você ainda pode abrir, ler e apagar.</p>
-<h2>O que o app é</h2><p>O Refúgio oferece apoio espiritual e informação para maiores de 18 anos. Ele não faz diagnóstico, não substitui tratamento e não promete resultado nem prazo.</p>`}};
+<h2>O que o app é</h2><p>O Entre Portas oferece apoio espiritual e informação para maiores de 18 anos. Ele não faz diagnóstico, não substitui tratamento e não promete resultado nem prazo.</p>`}};
 
 const entrada=()=>`<div class="top"><h1>Que bom que você veio</h1></div>${faixa()}`+P(['Um passo por dia, perto de Deus. Entre para continuar o seu caminho.'])+
 `<div class="stack"><a class="b" href="#criar">Criar conta</a><a class="b b2" href="#entrar">Já tenho conta</a></div><h2>Se está difícil agora</h2>`+socorro()+`<p class="s" style="margin-top:22px">Estas páginas abrem sem conta. O que você escreve ou marca no app não vai para a conta. <a href="#privacidade">O que fica guardado</a></p>`;

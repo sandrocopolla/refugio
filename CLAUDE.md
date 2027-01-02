@@ -1,4 +1,4 @@
-# Regras do projeto Refúgio
+# Regras do projeto Entre Portas
 
 App pago, sem nenhuma conexão com outros projetos do autor.
 
@@ -19,7 +19,7 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - Só para maiores de 18 anos.
 - Sempre grátis: Alívio, "Eu caí", Ajuda, "Para quem descobriu" e os 7 primeiros dias.
 - Sem contagem regressiva nem pressão para assinar.
-- Assinatura (`conta.js`): R$ 14,90 por mês ou R$ 119,90 por ano. Login com e-mail e senha para abrir o app; Alívio, "Eu caí", Ajuda e "Para quem descobriu" abrem sem conta. A conta guarda só o e-mail e a situação da assinatura; nunca respostas, dias, diário, uso nem se a pessoa é homem ou mulher. E-mail, fatura e extrato só dizem "Refúgio", nunca o assunto.
+- Assinatura (`conta.js`): R$ 14,90 por mês ou R$ 119,90 por ano. Login com e-mail e senha para abrir o app; Alívio, "Eu caí", Ajuda e "Para quem descobriu" abrem sem conta. A conta guarda só o e-mail e a situação da assinatura; nunca respostas, dias, diário, uso nem se a pessoa é homem ou mulher. E-mail, fatura e extrato só dizem "Entre Portas", nunca o assunto.
 - Nunca trancar: Alívio, "Eu caí", Ajuda, "Para quem descobriu", os 7 primeiros dias, `tr-fuga-8`, `tr-estresse-8` e `tr-mente-7` (dias de buscar ajuda) e o diário de quem já escreveu nele.
 - Homem ou mulher (`S.q.sexo`) escolhe a voz guia (`voz1()`), que a pessoa pode trocar (`S.q.voz`). Fica só no aparelho. Os áudios precisam das duas vozes.
 - Cancelar deve ser tão fácil quanto assinar. Não ligar `ABERTA` sem servidor, pagamento e proteção do conteúdo.
@@ -31,17 +31,18 @@ App pago, sem nenhuma conexão com outros projetos do autor.
 - Diário (`nsc2`): só gravado cifrado com a senha da pessoa (PBKDF2 + AES-GCM); a senha nunca é guardada. Nunca gravar o texto aberto, nem rascunho. O resumo da semana é calculado com o diário aberto, sem números, sem contar quedas e sem levar nada para fora dele.
 - As perguntas iniciais orientam: nunca dar nota nem diagnóstico.
 - Lembretes na agenda com título neutro, sem link nem nome do app.
-- No celular aparece apenas "Refúgio".
+- No celular aparece apenas "Entre Portas".
+- O app se chamava Refúgio até janeiro de 2027. Endereço, repositório, nomes de arquivo e de cópia (`refugio-`) continuam, para não quebrar o link nem o que está guardado no aparelho. "refúgio", em minúscula, nos versículos fica como está.
 
 ## Ao mudar o app
 - Aumentar `V` em `sw.js`, que precisa continuar começando com `refugio-`.
 
 ## Foco
-- O Refúgio existe para ajudar quem luta contra a pornografia a se libertar. Não criar trilha para o cônjuge ferido: para ele há só a página "Para quem descobriu".
+- O Entre Portas existe para ajudar quem luta contra a pornografia a se libertar. Não criar trilha para o cônjuge ferido: para ele há só a página "Para quem descobriu".
 - É para homens e mulheres: os textos falam aos dois. O adultério é tratado a partir de Mateus 5.27-28; nunca dizer que toda pessoa que vê pornografia vai trair.
 - O passo do dia abre com algo prático: tempo, título e três ações (`PR` e `PS`), sem versículo. A leitura e o texto bíblico ficam em "Entenda este passo". Ações concretas, seguras e possíveis no mesmo dia.
 - Na tela Hoje o caminho fica no escuro, e acende só cada dia concluído (`rio()`), sem linha de sequência.
-- `img/noite.jpg`: gerada por IA para o Refúgio e retocada; sem vela, cruz, pessoas ou texto.
+- `img/noite.jpg`: gerada por IA para o Entre Portas e retocada; sem vela, cruz, pessoas ou texto.
 - Trilhas por motivo (`trilhas.js`): desejo, estresse, fuga (tristeza, solidão, raiva), tédio, mente (curiosidade e fantasia) e casado, 30 dias cada. O motivo explica, não desculpa. A trilha do casado fala da parte de quem lê, nunca culpa o cônjuge nem pressiona por intimidade. O progresso (`S.m`) só é gravado se a pessoa permitir.
 - Visual: o app é escuro (a noite) e só as trilhas são claras (`.luz`, o amanhecer, Provérbios 4.18). A luz é Cristo, não o esforço; o céu clareia pelo número do dia, nunca pelo desempenho da pessoa.
 - O app é individual: fala só com quem luta e está tentando parar. Procurar um pastor ou irmão é convite, nunca condição nem cobrança.

@@ -1,4 +1,6 @@
-# Refúgio
+# Entre Portas
+
+Antes se chamava Refúgio; o endereço continua o mesmo.
 
 App cristão, em português, para quem quer deixar a pornografia. Projeto independente.
 

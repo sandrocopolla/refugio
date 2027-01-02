@@ -1,13 +1,13 @@
-// Refúgio: abre sem internet depois da primeira visita.
+// Entre Portas: abre sem internet depois da primeira visita.
 // Ao mudar algo no app, aumente o número abaixo.
-const V = 'refugio-v28';
+const V = 'refugio-v29';
 const ARQ = ['index.html', 'trilhas.js', 'conta.js', 'manifest.webmanifest', 'fonts/figtree.woff2', 'fonts/gabarito.woff2',
   'logo/refugio-icone-180.png', 'logo/refugio-icone-192.png', 'img/noite.jpg'];
 const raiz = self.registration.scope;
 const guarda = () => caches.open(V).then(c => c.addAll(ARQ.map(x => new Request(raiz + x, { cache: 'no-cache' }))));
 
 self.addEventListener('install', e => e.waitUntil(guarda().then(() => self.skipWaiting())));
-// Este endereço é dividido com outros sites do autor: só apaga as cópias antigas do próprio Refúgio.
+// Este endereço é dividido com outros sites do autor: só apaga as cópias antigas do próprio Entre Portas.
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(ks => Promise.all(ks.filter(k => k.startsWith('refugio-') && k !== V).map(k => caches.delete(k))))
   .then(() => self.clients.claim())));
